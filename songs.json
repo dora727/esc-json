@@ -2282,6 +2282,306 @@
                 "GF": "26",
                 "Performance": "https://youtu.be/HV-eOhTS8Dw"
             }
+        },
+        "2017": {
+            "AL": {
+                "Country": "Albania",
+                "Artist": "Lindita",
+                "Song": "World",
+                "SF1": "14",
+                "Performance": "https://youtu.be/NyKOBMAXFFA"
+            },
+            "AM": {
+                "Country": "Armenia",
+                "Artist": "Artsvik",
+                "Song": "Fly With Me",
+                "GF": "18",
+                "SF1": "7",
+                "Performance": "https://youtu.be/g373Libigw8"
+            },
+            "AT": {
+                "Country": "Austria",
+                "Artist": "Nathan Trent",
+                "Song": "Running On Air",
+                "GF": "16",
+                "SF2": "7",
+                "Performance": "https://youtu.be/gJIjZF5sgzg"
+            },
+            "AZ": {
+                "Country": "Azerbaijan",
+                "Artist": "Dihaj",
+                "Song": "Skeletons",
+                "GF": "14",
+                "SF1": "8",
+                "Performance": "https://youtu.be/g_HSRHqd_7s"
+            },
+            "BY": {
+                "Country": "Belarus",
+                "Artist": "Naviband",
+                "Song": "Story Of My Life",
+                "GF": "17",
+                "SF2": "9",
+                "Performance": "https://youtu.be/coFfFZvPmRY"
+            },
+            "BE": {
+                "Country": "Belgium",
+                "Artist": "Blanche",
+                "Song": "City Lights",
+                "GF": "4",
+                "SF1": "4",
+                "Performance": "https://youtu.be/oxsCmChDYwA"
+            },
+            "HR": {
+                "Country": "Croatia",
+                "Artist": "Jacques Houdek",
+                "Song": "My Friend",
+                "GF": "13",
+                "SF2": "11",
+                "Performance": "https://youtu.be/4Sya_GIxsw0"
+            },
+            "CY": {
+                "Country": "Cyprus",
+                "Artist": "Hovig",
+                "Song": "Gravity",
+                "GF": "19",
+                "SF1": "5",
+                "Performance": "https://youtu.be/ZDe9FCLgE04"
+            },
+            "CZ": {
+                "Country": "Czech Republic",
+                "Artist": "Martina Bárta",
+                "Song": "My Turn",
+                "SF1": "13",
+                "Performance": "https://youtu.be/-KT8_ZOHAXE"
+            },
+            "DK": {
+                "Country": "Denmark",
+                "Artist": "Anja",
+                "Song": "Where I Am",
+                "GF": "20",
+                "SF2": "10",
+                "Performance": "https://youtu.be/vUbGnq8maS0"
+            },
+            "EE": {
+                "Country": "Estonia",
+                "Artist": "Koit Toome & Laura",
+                "Song": "Verona",
+                "SF2": "16",
+                "Performance": "https://youtu.be/NxqPpzWYN1c"
+            },
+            "FI": {
+                "Country": "Finland",
+                "Artist": "Norma John",
+                "Song": "Blackbird",
+                "SF1": "12",
+                "Performance": "https://youtu.be/Ufba0nOz0fQ"
+            },
+            "FR": {
+                "Country": "France",
+                "Artist": "Alma",
+                "Song": "Requiem",
+                "GF": "12",
+                "Performance": "https://youtu.be/HjiLKsLQl4I"
+            },
+            "GE": {
+                "Country": "Georgia",
+                "Artist": "Tamara Gachechiladze",
+                "Song": "Keep the Faith",
+                "SF1": "11",
+                "Performance": "https://youtu.be/agSS_a3ccgA"
+            },
+            "DE": {
+                "Country": "Germany",
+                "Artist": "Levina",
+                "Song": "Perfect Life",
+                "GF": "25",
+                "Performance": "https://youtu.be/t1KKjykH6fw"
+            },
+            "GR": {
+                "Country": "Greece",
+                "Artist": "Demy",
+                "Song": "This Is Love",
+                "GF": "19",
+                "SF1": "10",
+                "Performance": "https://youtu.be/iO14p2uCzkM"
+            },
+            "HU": {
+                "Country": "Hungary",
+                "Artist": "Joci Pápai",
+                "Song": "Origo",
+                "GF": "8",
+                "SF2": "2",
+                "Performance": "https://youtu.be/hqM0AkP7zcI"
+            },
+            "IS": {
+                "Country": "Iceland",
+                "Artist": "Svala",
+                "Song": "Paper",
+                "SF1": "15",
+                "Performance": "https://youtu.be/UPlm18-AlGg"
+            },
+            "IE": {
+                "Country": "Ireland",
+                "Artist": "Brendan Murray",
+                "Song": "Dying to Try",
+                "SF2": "13",
+                "Performance": "https://youtu.be/EOpZikqrfOA"
+            },
+            "IL": {
+                "Country": "Israel",
+                "Artist": "IMRI",
+                "Song": "I Feel Alive",
+                "GF": "23",
+                "SF2": "3",
+                "Performance": "https://youtu.be/YapnW_zfWJk"
+            },
+            "IT": {
+                "Country": "Italy",
+                "Artist": "Francesco Gabbani",
+                "Song": "Occidentali's Karma",
+                "GF": "6",
+                "Performance": "https://youtu.be/KieE_MLv-ZY"
+            },
+            "LV": {
+                "Country": "Latvia",
+                "Artist": "Triana Park",
+                "Song": "Line",
+                "SF1": "18",
+                "Performance": "https://youtu.be/Vxos6ceOrRA"
+            },
+            "LT": {
+                "Country": "Lithuania",
+                "Artist": "Fusedmarc",
+                "Song": "Rain Of Revolution",
+                "SF2": "17",
+                "Performance": "https://youtu.be/-7WpnSMEPjc"
+            },
+            "MT": {
+                "Country": "Malta",
+                "Artist": "Claudia Faniello",
+                "Song": "Breathlessly",
+                "SF2": "16",
+                "Performance": "https://youtu.be/OXn-Ettr7yk"
+            },
+            "MD": {
+                "Country": "Moldova",
+                "Artist": "Sunstroke Project",
+                "Song": "Hey Mamma",
+                "GF": "3",
+                "SF1": "2",
+                "Performance": "https://youtu.be/SWaQdHoCvYk"
+            },
+            "ME": {
+                "Country": "Montenegro",
+                "Artist": "Slavko Kalezić",
+                "Song": "Space",
+                "SF1": "16",
+                "Performance": "https://youtu.be/rQ1BXJpfa4I"
+            },
+            "NL": {
+                "Country": "Netherlands",
+                "Artist": "OG3NE",
+                "Song": "Lights And Shadows",
+                "GF": "11",
+                "SF2": "4",
+                "Performance": "https://youtu.be/_9XsCqGg8ls"
+            },
+            "MK": {
+                "Country": "North Macedonia",
+                "Artist": "Jana Burčeska",
+                "Song": "Dance Alone",
+                "SF2": "15",
+                "Performance": "https://youtu.be/zLTk1hqS92o"
+            },
+            "NO": {
+                "Country": "Norway",
+                "Artist": "JOWST",
+                "Song": "Grab The Moment",
+                "GF": "10",
+                "SF2": "5",
+                "Performance": "https://youtu.be/U-Bk0PCotY0"
+            },
+            "PL": {
+                "Country": "Poland",
+                "Artist": "Kasia Moś",
+                "Song": "Flashlight",
+                "GF": "22",
+                "SF1": "9",
+                "Performance": "https://youtu.be/c3S3g0MKx08"
+            },
+            "PT": {
+                "Country": "Portugal",
+                "Artist": "Salvador Sobral",
+                "Song": "Amar Pelos Dois",
+                "GF": "1",
+                "SF1": "1",
+                "Performance": "https://youtu.be/Qotooj7ODCM"
+            },
+            "RO": {
+                "Country": "Romania",
+                "Artist": "Ilinca ft. Alex Florea",
+                "Song": "Yodel It!",
+                "GF": "7",
+                "SF2": "6",
+                "Performance": "https://youtu.be/ZSHc7iDuBCQ"
+            },
+            "RU": {
+                "Country": "Russia",
+                "Artist": "Yulia Samoylova",
+                "Song": "Flame Is Burning",
+                "SF1": "Withdrawn",
+                "Performance": "https://youtu.be/Qu5kSWkZqOI"
+            },
+            "SM": {
+                "Country": "San Marino",
+                "Artist": "Valentina Monetta and Jimmie Wilson",
+                "Song": "Spirit of the Night",
+                "SF2": "18",
+                "Performance": "https://youtu.be/UC7QzXPnt6k"
+            },
+            "RS": {
+                "Country": "Serbia",
+                "Artist": "Tijana Bogićević",
+                "Song": "In Too Deep",
+                "SF2": "11",
+                "Performance": "https://youtu.be/A0wAd-a0hXA"
+            },
+            "SI": {
+                "Country": "Slovenia",
+                "Artist": "Omar Naber",
+                "Song": "On My Way",
+                "SF1": "17",
+                "Performance": "https://youtu.be/vbGub2klcV4"
+            },
+            "ES": {
+                "Country": "Spain",
+                "Artist": "Manel Navarro",
+                "Song": "Do It For Your Lover",
+                "GF": "26",
+                "Performance": "https://youtu.be/qAOXHdLdlqQ"
+            },
+            "SE": {
+                "Country": "Sweden",
+                "Artist": "Robin Bengtsson",
+                "Song": "I Can't Go On",
+                "GF": "5",
+                "SF1": "3",
+                "Performance": "https://youtu.be/yqSV81kmsbQ"
+            },
+            "CH": {
+                "Country": "Switzerland",
+                "Artist": "Timebelle",
+                "Song": "Apollo",
+                "SF2": "12",
+                "Performance": "https://youtu.be/OrNPRfS9Sbg"
+            },
+            "GB": {
+                "Country": "United Kingdom",
+                "Artist": "Lucie Jones",
+                "Song": "Never Give Up On You",
+                "GF": "15",
+                "Performance": "https://youtu.be/Fl1GYTg4GmA"
+            }
         }
     },
     "esca": {
