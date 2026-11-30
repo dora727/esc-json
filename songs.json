@@ -1978,17 +1978,17 @@
             "AL": {
                 "Country": "Albania",
                 "Artist": "Jonida Maliqi",
-                "Song": "Ktheju tokës",
+                "Song": "Ktheju Tokës",
                 "GF": "17",
                 "SF2": "9",
-                "Performance": ""
+                "Performance": "https://youtu.be/-NAbYUoxIfg"
             },
             "AM": {
                 "Country": "Armenia",
                 "Artist": "Srbuk",
                 "Song": "Walking Out",
                 "SF2": "16",
-                "Performance": ""
+                "Performance": "https://youtu.be/avBwSUYlTtI"
             },
             "AU": {
                 "Country": "Australia",
@@ -1996,14 +1996,14 @@
                 "Song": "Zero Gravity",
                 "GF": "9",
                 "SF1": "1",
-                "Performance": ""
+                "Performance": "https://youtu.be/Eo5H62mCIsg"
             },
             "AT": {
                 "Country": "Austria",
-                "Artist": "Pænda",
+                "Artist": "PÆNDA",
                 "Song": "Limits",
                 "SF2": "17",
-                "Performance": ""
+                "Performance": "https://youtu.be/FVSZDF9O-bA"
             },
             "AZ": {
                 "Country": "Azerbaijan",
@@ -2011,7 +2011,7 @@
                 "Song": "Truth",
                 "GF": "8",
                 "SF2": "5",
-                "Performance": ""
+                "Performance": "https://youtu.be/D6vvuCiHwSs"
             },
             "BY": {
                 "Country": "Belarus",
@@ -2019,21 +2019,21 @@
                 "Song": "Like It",
                 "GF": "24",
                 "SF1": "10",
-                "Performance": ""
+                "Performance": "https://youtu.be/C1Y9LBusHzA"
             },
             "BE": {
                 "Country": "Belgium",
                 "Artist": "Eliot",
                 "Song": "Wake Up",
                 "SF1": "13",
-                "Performance": ""
+                "Performance": "https://youtu.be/iFB9NnjU4ns"
             },
             "HR": {
                 "Country": "Croatia",
                 "Artist": "Roko",
                 "Song": "The Dream",
                 "SF2": "14",
-                "Performance": ""
+                "Performance": "https://youtu.be/gXT5E8kUgfs"
             },
             "CY": {
                 "Country": "Cyprus",
@@ -2041,15 +2041,15 @@
                 "Song": "Replay",
                 "GF": "13",
                 "SF1": "9",
-                "Performance": ""
+                "Performance": "https://youtu.be/wIpEI-NhRxg"
             },
             "CZ": {
                 "Country": "Czech Republic",
                 "Artist": "Lake Malawi",
-                "Song": "Friend of a Friend",
+                "Song": "Friend Of A Friend",
                 "GF": "11",
                 "SF1": "2",
-                "Performance": ""
+                "Performance": "https://youtu.be/NJxLKFZKhNs"
             },
             "DK": {
                 "Country": "Denmark",
@@ -2057,7 +2057,7 @@
                 "Song": "Love Is Forever",
                 "GF": "12",
                 "SF2": "10",
-                "Performance": ""
+                "Performance": "https://youtu.be/mucmvTLHJQM"
             },
             "EE": {
                 "Country": "Estonia",
@@ -2065,35 +2065,35 @@
                 "Song": "Storm",
                 "GF": "20",
                 "SF1": "4",
-                "Performance": ""
+                "Performance": "https://youtu.be/PppvSl3_W4E"
             },
             "FI": {
                 "Country": "Finland",
                 "Artist": "Darude feat. Sebastian Rejman",
                 "Song": "Look Away",
                 "SF1": "17",
-                "Performance": ""
+                "Performance": "https://youtu.be/VSPhIwOJfRs"
             },
             "FR": {
                 "Country": "France",
                 "Artist": "Bilal Hassani",
                 "Song": "Roi",
                 "GF": "16",
-                "Performance": ""
+                "Performance": "https://youtu.be/AjZNbIQtWvw"
             },
             "GE": {
                 "Country": "Georgia",
                 "Artist": "Oto Nemsadze",
-                "Song": "Keep on Going",
+                "Song": "Keep On Going",
                 "SF1": "14",
-                "Performance": ""
+                "Performance": "https://youtu.be/vu4nHsaAJwU"
             },
             "DE": {
                 "Country": "Germany",
                 "Artist": "S!sters",
                 "Song": "Sister",
                 "GF": "25",
-                "Performance": ""
+                "Performance": "https://youtu.be/yFbSj_yPCPM"
             },
             "GR": {
                 "Country": "Greece",
@@ -2101,57 +2101,57 @@
                 "Song": "Better Love",
                 "GF": "21",
                 "SF1": "5",
-                "Performance": ""
+                "Performance": "https://youtu.be/5pQV_-40m_U"
             },
             "HU": {
                 "Country": "Hungary",
                 "Artist": "Joci Pápai",
-                "Song": "Az én apám",
+                "Song": "Az Én Apám",
                 "SF1": "12",
-                "Performance": ""
+                "Performance": "https://youtu.be/IpVr0pBLfI4"
             },
             "IS": {
                 "Country": "Iceland",
                 "Artist": "Hatari",
-                "Song": "Hatrið mun sigra",
+                "Song": "Hatrið Mun Sigra",
                 "GF": "10",
                 "SF1": "3",
-                "Performance": ""
+                "Performance": "https://youtu.be/kTb69WkBbvs"
             },
             "IE": {
                 "Country": "Ireland",
                 "Artist": "Sarah McTernan",
                 "Song": "22",
                 "SF2": "18",
-                "Performance": ""
+                "Performance": "https://youtu.be/lX7DT9GMHQM"
             },
             "IL": {
                 "Country": "Israel",
                 "Artist": "Kobi Marimi",
                 "Song": "Home",
                 "GF": "23",
-                "Performance": ""
+                "Performance": "https://youtu.be/uCdS42uCqP0"
             },
             "IT": {
                 "Country": "Italy",
                 "Artist": "Mahmood",
                 "Song": "Soldi",
                 "GF": "2",
-                "Performance": ""
+                "Performance": "https://youtu.be/M-aoyPa41Ic"
             },
             "LV": {
                 "Country": "Latvia",
                 "Artist": "Carousel",
                 "Song": "That Night",
                 "SF2": "15",
-                "Performance": ""
+                "Performance": "https://youtu.be/NCtKU3m3R-8"
             },
             "LT": {
                 "Country": "Lithuania",
                 "Artist": "Jurij Veklenko",
-                "Song": "Run with the Lions",
+                "Song": "Run With The Lions",
                 "SF2": "11",
-                "Performance": ""
+                "Performance": "https://youtu.be/5Nb3HMzsfZY"
             },
             "MT": {
                 "Country": "Malta",
@@ -2159,21 +2159,21 @@
                 "Song": "Chameleon",
                 "GF": "14",
                 "SF2": "8",
-                "Performance": ""
+                "Performance": "https://youtu.be/H-byNyainRA"
             },
             "MD": {
                 "Country": "Moldova",
                 "Artist": "Anna Odobescu",
                 "Song": "Stay",
                 "SF2": "12",
-                "Performance": ""
+                "Performance": "https://youtu.be/-mo207V5Z2o"
             },
             "ME": {
                 "Country": "Montenegro",
-                "Artist": "D mol",
+                "Artist": "D Mol",
                 "Song": "Heaven",
                 "SF1": "16",
-                "Performance": ""
+                "Performance": "https://youtu.be/oV200JAouTc"
             },
             "NL": {
                 "Country": "Netherlands",
@@ -2181,7 +2181,7 @@
                 "Song": "Arcade",
                 "GF": "1",
                 "SF2": "1",
-                "Performance": ""
+                "Performance": "https://youtu.be/R3D-r4ogr7s"
             },
             "MK": {
                 "Country": "North Macedonia",
@@ -2189,36 +2189,36 @@
                 "Song": "Proud",
                 "GF": "7",
                 "SF2": "2",
-                "Performance": ""
+                "Performance": "https://youtu.be/0pAURAsum4A"
             },
             "NO": {
                 "Country": "Norway",
                 "Artist": "KEiiNO",
-                "Song": "Spirit in the Sky",
+                "Song": "Spirit In The Sky",
                 "GF": "6",
                 "SF2": "7",
-                "Performance": ""
+                "Performance": "https://youtu.be/Ovt7YGHAj8I"
             },
             "PL": {
                 "Country": "Poland",
                 "Artist": "Tulia",
-                "Song": "Fire of Love (Pali się)",
+                "Song": "Fire Of Love (Pali Się)",
                 "SF1": "11",
-                "Performance": ""
+                "Performance": "https://youtu.be/IEu0F5uobVo"
             },
             "PT": {
                 "Country": "Portugal",
                 "Artist": "Conan Osíris",
                 "Song": "Telemóveis",
                 "SF1": "15",
-                "Performance": ""
+                "Performance": "https://youtu.be/SIGn9_yMLn4"
             },
             "RO": {
                 "Country": "Romania",
                 "Artist": "Ester Peony",
-                "Song": "On a Sunday",
+                "Song": "On A Sunday",
                 "SF2": "13",
-                "Performance": ""
+                "Performance": "https://youtu.be/cZC9o_Z90yo"
             },
             "RU": {
                 "Country": "Russia",
@@ -2226,7 +2226,7 @@
                 "Song": "Scream",
                 "GF": "3",
                 "SF2": "6",
-                "Performance": ""
+                "Performance": "https://youtu.be/eNzlxEZ_JG4"
             },
             "SM": {
                 "Country": "San Marino",
@@ -2234,7 +2234,7 @@
                 "Song": "Say Na Na Na",
                 "GF": "19",
                 "SF1": "8",
-                "Performance": ""
+                "Performance": "https://youtu.be/d_iEis_ZRoQ"
             },
             "RS": {
                 "Country": "Serbia",
@@ -2242,7 +2242,7 @@
                 "Song": "Kruna",
                 "GF": "18",
                 "SF1": "7",
-                "Performance": ""
+                "Performance": "https://youtu.be/X0mdaeAyPvA"
             },
             "SI": {
                 "Country": "Slovenia",
@@ -2250,22 +2250,22 @@
                 "Song": "Sebi",
                 "GF": "15",
                 "SF1": "6",
-                "Performance": ""
+                "Performance": "https://youtu.be/vGtPNQ6g6Ng"
             },
             "ES": {
                 "Country": "Spain",
                 "Artist": "Miki",
-                "Song": "La venda",
+                "Song": "La Venda",
                 "GF": "22",
-                "Performance": ""
+                "Performance": "https://youtu.be/lWXuohnM14U"
             },
             "SE": {
                 "Country": "Sweden",
                 "Artist": "John Lundvik",
-                "Song": "Too Late for Love",
+                "Song": "Too Late For Love",
                 "GF": "5",
                 "SF2": "3",
-                "Performance": ""
+                "Performance": "https://youtu.be/oEdWkdVKIqQ"
             },
             "CH": {
                 "Country": "Switzerland",
@@ -2273,14 +2273,14 @@
                 "Song": "She Got Me",
                 "GF": "4",
                 "SF2": "4",
-                "Performance": ""
+                "Performance": "https://youtu.be/8aUYzqAIdoM"
             },
             "GB": {
                 "Country": "United Kingdom",
                 "Artist": "Michael Rice",
-                "Song": "Bigger than Us",
+                "Song": "Bigger Than Us",
                 "GF": "26",
-                "Performance": ""
+                "Performance": "https://youtu.be/HV-eOhTS8Dw"
             }
         }
     },
