@@ -2622,6 +2622,14 @@
                 "SF1": "7",
                 "Performance": "https://youtu.be/g373Libigw8"
             },
+            "AU": {
+                "Country": "Australia",
+                "Artist": "Isaiah",
+                "Song": "Don't Come Easy",
+                "GF": "9",
+                "SF1": "6",
+                "Performance": "https://youtu.be/YTCP4S1dqwA"
+            },
             "AT": {
                 "Country": "Austria",
                 "Artist": "Nathan Trent",
@@ -2654,19 +2662,27 @@
                 "SF1": "4",
                 "Performance": "https://youtu.be/oxsCmChDYwA"
             },
+            "BG": {
+                "Country": "Bulgaria",
+                "Artist": "Kristian Kostov",
+                "Song": "Beautiful Mess",
+                "GF": "2",
+                "SF2": "1",
+                "Performance": "https://youtu.be/OMmm-G078LM"
+            },
             "HR": {
                 "Country": "Croatia",
                 "Artist": "Jacques Houdek",
                 "Song": "My Friend",
                 "GF": "13",
-                "SF2": "11",
+                "SF2": "8",
                 "Performance": "https://youtu.be/4Sya_GIxsw0"
             },
             "CY": {
                 "Country": "Cyprus",
                 "Artist": "Hovig",
                 "Song": "Gravity",
-                "GF": "19",
+                "GF": "21",
                 "SF1": "5",
                 "Performance": "https://youtu.be/ZDe9FCLgE04"
             },
@@ -2689,7 +2705,7 @@
                 "Country": "Estonia",
                 "Artist": "Koit Toome & Laura",
                 "Song": "Verona",
-                "SF2": "16",
+                "SF2": "14",
                 "Performance": "https://youtu.be/NxqPpzWYN1c"
             },
             "FI": {
@@ -2897,6 +2913,13 @@
                 "Song": "Apollo",
                 "SF2": "12",
                 "Performance": "https://youtu.be/OrNPRfS9Sbg"
+            },
+            "UA": {
+                "Country": "Ukraine",
+                "Artist": "O.Torvald",
+                "Song": "Time",
+                "GF": "24",
+                "Performance": "https://youtu.be/mogNLkIEI0k"
             },
             "GB": {
                 "Country": "United Kingdom",
