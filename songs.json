@@ -94,37 +94,40 @@
             },
             "AT": {
                 "Country": "Austria",
-                "Artist": "Cosmó",
+                "Artist": "COSMÓ",
                 "Song": "Tanzschein",
                 "GF": "24",
                 "Performance": "https://youtu.be/54QfFpYXFH4"
             },
             "AZ": {
                 "Country": "Azerbaijan",
-                "Artist": "Jiva",
+                "Artist": "JIVA",
                 "Song": "Just Go",
                 "SF2": "15",
                 "Performance": "https://youtu.be/LQDvYwYIT54"
             },
             "BE": {
                 "Country": "Belgium",
-                "Artist": "Essyla",
+                "Artist": "ESSYLA",
                 "Song": "Dancing on the Ice",
                 "GF": "21",
+                "SF1": "10",
                 "Performance": "https://youtu.be/idypOezpL_w"
             },
             "BG": {
                 "Country": "Bulgaria",
-                "Artist": "Dara",
+                "Artist": "DARA",
                 "Song": "Bangaranga",
                 "GF": "1",
+                "SF2": "1",
                 "Performance": "https://youtu.be/EltgrumKJfk"
             },
             "HR": {
                 "Country": "Croatia",
-                "Artist": "Lelek",
+                "Artist": "LELEK",
                 "Song": "Andromeda",
                 "GF": "15",
+                "SF1": "6",
                 "Performance": "https://youtu.be/7J05a7u3NGs"
             },
             "CY": {
@@ -132,6 +135,7 @@
                 "Artist": "Antigoni",
                 "Song": "JALLA",
                 "GF": "19",
+                "SF2": "10",
                 "Performance": "https://youtu.be/7i-k5QR6A6I"
             },
             "CZ": {
@@ -139,27 +143,30 @@
                 "Artist": "Daniel Zizka",
                 "Song": "CROSSROADS",
                 "GF": "16",
+                "SF2": "9",
                 "Performance": "https://youtu.be/XC_OUHdMOr0"
             },
             "DK": {
                 "Country": "Denmark",
                 "Artist": "Søren Torpegaard Lund",
-                "Song": "Før vi går hjem",
+                "Song": "Før Vi Går Hjem",
                 "GF": "7",
+                "SF2": "5",
                 "Performance": "https://youtu.be/5lBWuEZ2qyo"
             },
             "EE": {
                 "Country": "Estonia",
                 "Artist": "Vanilla Ninja",
-                "Song": "Too Epic to Be True",
+                "Song": "Too Epic To Be True",
                 "SF1": "11",
                 "Performance": "https://youtu.be/FfvawqmkXnA"
             },
             "FI": {
                 "Country": "Finland",
-                "Artist": "Linda Lampenius & Pete Parkkonen",
+                "Artist": "Linda Lampenius x Pete Parkkonen",
                 "Song": "Liekinheitin",
                 "GF": "6",
+                "SF1": "3",
                 "Performance": "https://youtu.be/CmPkrjTtrwE"
             },
             "FR": {
@@ -188,6 +195,7 @@
                 "Artist": "Akylas",
                 "Song": "Ferto",
                 "GF": "10",
+                "SF1": "7",
                 "Performance": "https://youtu.be/Rfd-6uAG4Rc"
             },
             "IL": {
@@ -195,12 +203,13 @@
                 "Artist": "Noam Bettan",
                 "Song": "Michelle",
                 "GF": "2",
+                "SF1": "1",
                 "Performance": "https://youtu.be/E2aL4xRzNXI"
             },
             "IT": {
                 "Country": "Italy",
                 "Artist": "Sal Da Vinci",
-                "Song": "Per sempre sì",
+                "Song": "Per Sempre Sì",
                 "GF": "5",
                 "Performance": "https://youtu.be/rNpFNJLhSfA"
             },
@@ -214,8 +223,9 @@
             "LT": {
                 "Country": "Lithuania",
                 "Artist": "Lion Ceccah",
-                "Song": "Sólo quiero más",
+                "Song": "Sólo Quiero Más",
                 "GF": "22",
+                "SF1": "8",
                 "Performance": "https://youtu.be/RYmEt4mm_oU"
             },
             "LU": {
@@ -230,6 +240,7 @@
                 "Artist": "AIDAN",
                 "Song": "Bella",
                 "GF": "18",
+                "SF2": "8",
                 "Performance": "https://youtu.be/03FaNB7J0A4"
             },
             "MD": {
@@ -237,6 +248,7 @@
                 "Artist": "Satoshi",
                 "Song": "Viva, Moldova!",
                 "GF": "8",
+                "SF1": "4",
                 "Performance": "https://youtu.be/CKV15yxAsIQ"
             },
             "ME": {
@@ -251,6 +263,7 @@
                 "Artist": "JONAS LOVV",
                 "Song": "YA YA YA",
                 "GF": "14",
+                "SF2": "4",
                 "Performance": "https://youtu.be/e7GWq-GeeD0"
             },
             "PL": {
@@ -258,6 +271,7 @@
                 "Artist": "ALICJA",
                 "Song": "Pray",
                 "GF": "12",
+                "SF1": "2",
                 "Performance": "https://youtu.be/NRTkNIyT_S0"
             },
             "PT": {
@@ -272,6 +286,7 @@
                 "Artist": "Alexandra Căpitănescu",
                 "Song": "Choke Me",
                 "GF": "3",
+                "SF2": "2",
                 "Performance": "https://youtu.be/TpMQ6dhcvvE"
             },
             "SM": {
@@ -284,8 +299,9 @@
             "RS": {
                 "Country": "Serbia",
                 "Artist": "LAVINA",
-                "Song": "Kraj mene",
+                "Song": "Kraj Mene",
                 "GF": "17",
+                "SF1": "5",
                 "Performance": "https://youtu.be/0Nuwjfp06Xc"
             },
             "SE": {
@@ -293,6 +309,7 @@
                 "Artist": "FELICIA",
                 "Song": "My System",
                 "GF": "20",
+                "SF1": "9",
                 "Performance": "https://youtu.be/6pmj0jbFKGU"
             },
             "CH": {
@@ -307,6 +324,7 @@
                 "Artist": "LELÉKA",
                 "Song": "Ridnym",
                 "GF": "9",
+                "SF2": "6",
                 "Performance": "https://youtu.be/JYHhcKhzE-o"
             },
             "GB": {
@@ -440,7 +458,7 @@
             "IS": {
                 "Country": "Iceland",
                 "Artist": "VÆB",
-                "Song": "Róa",
+                "Song": "RÓA",
                 "GF": "25",
                 "SF1": "6",
                 "Performance": "https://youtu.be/c73Lx1QUZZA"
@@ -541,7 +559,7 @@
             "SM": {
                 "Country": "San Marino",
                 "Artist": "Gabry Ponte",
-                "Song": "Tutta l'Italia",
+                "Song": "Tutta L'Italia",
                 "GF": "26",
                 "SF1": "10",
                 "Performance": "https://youtu.be/hq6XIRKmA2A"
@@ -593,7 +611,7 @@
             "GB": {
                 "Country": "United Kingdom",
                 "Artist": "Remember Monday",
-                "Song": "What the Hell Just Happened?",
+                "Song": "What The Hell Just Happened?",
                 "GF": "19",
                 "Performance": "https://youtu.be/Ur5qRh0BaHk"
             }
@@ -639,7 +657,7 @@
             "BE": {
                 "Country": "Belgium",
                 "Artist": "Mustii",
-                "Song": "Before the Party's Over",
+                "Song": "Before The Party’s Over",
                 "SF2": "13",
                 "Performance": "https://youtu.be/hNIemQwCaM4"
             },
@@ -783,7 +801,7 @@
             "MD": {
                 "Country": "Moldova",
                 "Artist": "Natalia Barbu",
-                "Song": "In the Middle",
+                "Song": "In The Middle",
                 "SF1": "13",
                 "Performance": "https://youtu.be/evIoGkZXj2s"
             },
@@ -922,7 +940,7 @@
             "BE": {
                 "Country": "Belgium",
                 "Artist": "Gustaph",
-                "Song": "Because of You",
+                "Song": "Because Of You",
                 "GF": "7",
                 "SF2": "8",
                 "Performance": "https://youtu.be/U1xD14IMKtg"
@@ -1056,7 +1074,7 @@
             "MD": {
                 "Country": "Moldova",
                 "Artist": "Pasha Parfeni",
-                "Song": "Soarele și Luna",
+                "Song": "Soarele şi Luna",
                 "GF": "18",
                 "SF1": "5",
                 "Performance": "https://youtu.be/SABOfYgGk8M"
@@ -1147,7 +1165,7 @@
             },
             "UA": {
                 "Country": "Ukraine",
-                "Artist": "Tvorchi",
+                "Artist": "TVORCHI",
                 "Song": "Heart Of Steel",
                 "GF": "6",
                 "Performance": "https://youtu.be/I2oqDpefJ1s"
@@ -1299,7 +1317,7 @@
             "IE": {
                 "Country": "Ireland",
                 "Artist": "Brooke",
-                "Song": "That's Rich",
+                "Song": "That’s Rich",
                 "SF2": "15",
                 "Performance": "https://youtu.be/Kq2AJrWm04s"
             },
@@ -1341,7 +1359,7 @@
             },
             "MD": {
                 "Country": "Moldova",
-                "Artist": "Zdob și Zdub & Advahov Brothers",
+                "Artist": "Zdob şi Zdub & Advahov Brothers",
                 "Song": "Trenulețul",
                 "GF": "7",
                 "SF1": "8",
@@ -1357,7 +1375,7 @@
             "NL": {
                 "Country": "Netherlands",
                 "Artist": "S10",
-                "Song": "De diepte",
+                "Song": "De Diepte",
                 "GF": "11",
                 "SF1": "2",
                 "Performance": "https://youtu.be/sgOnu7ux2-k"
@@ -1457,7 +1475,7 @@
             "GB": {
                 "Country": "United Kingdom",
                 "Artist": "Sam Ryder",
-                "Song": "Space Man",
+                "Song": "SPACE MAN",
                 "GF": "2",
                 "Performance": "https://youtu.be/RZ0hqX_92zI"
             }
@@ -1503,7 +1521,7 @@
             },
             "BG": {
                 "Country": "Bulgaria",
-                "Artist": "Victoria",
+                "Artist": "VICTORIA",
                 "Song": "Growing Up Is Getting Old",
                 "GF": "11",
                 "SF2": "3",
@@ -1593,7 +1611,7 @@
             "IE": {
                 "Country": "Ireland",
                 "Artist": "Lesley Roy",
-                "Song": "Maps",
+                "Song": "MAPS",
                 "SF1": "16",
                 "Performance": "https://youtu.be/FY2rxbZNvZ0"
             },
@@ -1630,7 +1648,7 @@
             "MT": {
                 "Country": "Malta",
                 "Artist": "Destiny",
-                "Song": "Je me casse",
+                "Song": "Je Me Casse",
                 "GF": "7",
                 "SF1": "1",
                 "Performance": "https://youtu.be/jbbc2yKnv0M"
@@ -1659,7 +1677,7 @@
             },
             "NO": {
                 "Country": "Norway",
-                "Artist": "Tix",
+                "Artist": "TIX",
                 "Song": "Fallen Angel",
                 "GF": "18",
                 "SF1": "10",
@@ -1697,7 +1715,7 @@
             },
             "SM": {
                 "Country": "San Marino",
-                "Artist": "Senhit feat. Flo Rida",
+                "Artist": "Senhit",
                 "Song": "Adrenalina",
                 "GF": "22",
                 "SF2": "9",
@@ -1863,7 +1881,7 @@
             "GR": {
                 "Country": "Greece",
                 "Artist": "Stefania",
-                "Song": "Supergirl",
+                "Song": "SUPERG!RL",
                 "Performance": "https://youtu.be/dJxCINWp_j0"
             },
             "IS": {
@@ -1875,7 +1893,7 @@
             "IE": {
                 "Country": "Ireland",
                 "Artist": "Lesley Roy",
-                "Song": "Story of My Life",
+                "Song": "Story Of My Life",
                 "Performance": "https://youtu.be/HLgE0Ayl5Hc"
             },
             "IL": {
@@ -1923,7 +1941,7 @@
             "MK": {
                 "Country": "North Macedonia",
                 "Artist": "Vasil",
-                "Song": "You",
+                "Song": "YOU",
                 "Performance": "https://youtu.be/xPZumQQExQc"
             },
             "NO": {
@@ -2756,7 +2774,7 @@
             "GE": {
                 "Country": "Georgia",
                 "Artist": "Tamara Gachechiladze",
-                "Song": "Keep the Faith",
+                "Song": "Keep The Faith",
                 "SF1": "11",
                 "Performance": "https://youtu.be/agSS_a3ccgA"
             },
@@ -2793,7 +2811,7 @@
             "IE": {
                 "Country": "Ireland",
                 "Artist": "Brendan Murray",
-                "Song": "Dying to Try",
+                "Song": "Dying To Try",
                 "SF2": "13",
                 "Performance": "https://youtu.be/EOpZikqrfOA"
             },
@@ -2851,7 +2869,7 @@
             "NL": {
                 "Country": "Netherlands",
                 "Artist": "OG3NE",
-                "Song": "Lights And Shadows",
+                "Song": "Lights and Shadows",
                 "GF": "11",
                 "SF2": "4",
                 "Performance": "https://youtu.be/_9XsCqGg8ls"
@@ -2979,7 +2997,7 @@
             "AU": {
                 "Country": "Australia",
                 "Artist": "Dami Im",
-                "Song": "Sound of Silence",
+                "Song": "Sound Of Silence",
                 "GF": "2",
                 "SF2": "1",
                 "Performance": "https://youtu.be/5ymFX91HwM0"
@@ -4829,7 +4847,7 @@
             "BE": {
                 "Country": "Belgium",
                 "Artist": "Tom Dice",
-                "Song": "Me and My Guitar",
+                "Song": "Me And My Guitar",
                 "GF": "6",
                 "SF1": "1",
                 "Performance": "https://youtu.be/lTsnwGrPKEI"
@@ -5316,7 +5334,7 @@
             },
             "PT": {
                 "Country": "Portugal",
-                "Artist": "Flor-de-Lis",
+                "Artist": "Flor-de-lis",
                 "Song": "Todas As Ruas Do Amor",
                 "GF": "15",
                 "SF1": "8",
@@ -6576,7 +6594,7 @@
             },
             "UA": {
                 "Country": "Ukraine",
-                "Artist": "GreenJolly",
+                "Artist": "Greenjolly",
                 "Song": "Razom Nas Bahato",
                 "GF": "19",
                 "Performance": "https://youtu.be/N5u6J_mbhLU"
@@ -7253,7 +7271,7 @@
             "GR": {
                 "Country": "Greece",
                 "Artist": "Antique",
-                "Song": "(I Would) Die for You",
+                "Song": "(I Would) Die For You",
                 "GF": "3",
                 "Performance": "https://youtu.be/ttprkE2iS00"
             },
@@ -7608,7 +7626,7 @@
             },
             "TH": {
                 "Country": "Thailand",
-                "Artist": "MANG X DAOU",
+                "Artist": "MANG x DAOU",
                 "Song": "Aroma",
                 "GF": "2",
                 "Performance": "https://youtu.be/V96Bd3Bqt60"
@@ -7616,7 +7634,7 @@
             "VN": {
                 "Country": "Vietnam",
                 "Artist": "Tóc Tiên",
-                "Song": "Em Tiên",
+                "Song": "EM TIÊN",
                 "GF": "3",
                 "Performance": "https://youtu.be/4flXEWQe_rs"
             }
