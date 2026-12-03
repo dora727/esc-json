@@ -2387,7 +2387,7 @@
       },
       "BG": {
         "Country": "Bulgaria",
-        "Artist": "Equinox",
+        "Artist": "EQUINOX",
         "Song": "Bones",
         "GF": "14",
         "SF1": "7",
@@ -5283,9 +5283,9 @@
       "MK": {
         "Country": "Macedonia",
         "Artist": "Next Time",
-        "Song": "Nešto što kje ostane",
+        "Song": "Nešto Što Ke Ostane",
         "SF1": "10",
-        "Performance": ""
+        "Performance": "https://youtu.be/pQGwcMRp-B8"
       },
       "MT": {
         "Country": "Malta",
@@ -5485,11 +5485,11 @@
       },
       "HR": {
         "Country": "Croatia",
-        "Artist": "Kraljevi ulice & 75 Cents",
+        "Artist": "Kraljevi Ulice & 75 Cents",
         "Song": "Romanca",
         "GF": "21",
         "SF2": "4",
-        "Performance": ""
+        "Performance": "https://youtu.be/hcz-GO4ujbA"
       },
       "CY": {
         "Country": "Cyprus",
@@ -6030,11 +6030,11 @@
       },
       "TR": {
         "Country": "Turkey",
-        "Artist": "Kenan Doğulu",
-        "Song": "Shake It Up Şekerim",
+        "Artist": "Kenan Dogulu",
+        "Song": "Shake It Up Shekerim",
         "GF": "4",
         "SF": "3",
-        "Performance": ""
+        "Performance": "https://youtu.be/pSs1XHuFfuQ"
       },
       "UA": {
         "Country": "Ukraine",
@@ -6170,17 +6170,17 @@
       "IE": {
         "Country": "Ireland",
         "Artist": "Brian Kennedy",
-        "Song": "Every Song Is a Cry for Love",
+        "Song": "Every Song Is A Cry For Love",
         "GF": "10",
         "SF": "9",
-        "Performance": ""
+        "Performance": "https://youtu.be/6BzFlczwSf8"
       },
       "IL": {
         "Country": "Israel",
         "Artist": "Eddie Butler",
-        "Song": "Together We Are One",
+        "Song": "Ze Hazman",
         "GF": "23",
-        "Performance": ""
+        "Performance": "https://youtu.be/GzDgdDbHM6g"
       },
       "LV": {
         "Country": "Latvia",
@@ -6203,7 +6203,7 @@
         "Song": "Ninanajna",
         "GF": "12",
         "SF": "10",
-        "Performance": ""
+        "Performance": "https://youtu.be/C9UDfNSIYyY"
       },
       "MT": {
         "Country": "Malta",
@@ -6279,9 +6279,9 @@
       "ES": {
         "Country": "Spain",
         "Artist": "Las Ketchup",
-        "Song": "Un Blodymary",
+        "Song": "Bloody Mary",
         "GF": "21",
-        "Performance": ""
+        "Performance": " https://youtu.be/N8HnyH8PHVI"
       },
       "SE": {
         "Country": "Sweden",
@@ -6301,10 +6301,10 @@
       "TR": {
         "Country": "Turkey",
         "Artist": "Sibel Tüzün",
-        "Song": "Süper Star",
+        "Song": "Superstar",
         "GF": "11",
         "SF": "8",
-        "Performance": ""
+        "Performance": "https://youtu.be/BlIDxZ1YfVc"
       },
       "UA": {
         "Country": "Ukraine",
@@ -6492,11 +6492,11 @@
       },
       "MD": {
         "Country": "Moldova",
-        "Artist": "Zdob și Zdub",
-        "Song": "Boonika bate doba",
+        "Artist": "Zdob Si Zdub",
+        "Song": "Boonika Bate Toba",
         "GF": "6",
         "SF": "2",
-        "Performance": ""
+        "Performance": "https://youtu.be/mVhtWfC7RF4"
       },
       "MC": {
         "Country": "Monaco",
@@ -6611,10 +6611,10 @@
       "AL": {
         "Country": "Albania",
         "Artist": "Anjeza Shahini",
-        "Song": "The Image of You",
+        "Song": "The Image Of You",
         "GF": "7",
         "SF": "4",
-        "Performance": ""
+        "Performance": "https://youtu.be/NrVrCJFCejs"
       },
       "AD": {
         "Country": "Andorra",
@@ -6647,18 +6647,18 @@
       "BA": {
         "Country": "Bosnia and Herzegovina",
         "Artist": "Deen",
-        "Song": "In the Disco",
+        "Song": "In The Disco",
         "GF": "9",
         "SF": "7",
-        "Performance": ""
+        "Performance": "https://youtu.be/23h__RssJQo"
       },
       "HR": {
         "Country": "Croatia",
-        "Artist": "Ivan Mikulić",
-        "Song": "You Are the Only One",
+        "Artist": "Ivan Mikulic",
+        "Song": "You Are The Only One",
         "GF": "12",
         "SF": "9",
-        "Performance": ""
+        "Performance": "https://youtu.be/WnuBcWHRMjY"
       },
       "CY": {
         "Country": "Cyprus",
@@ -6748,11 +6748,11 @@
       },
       "MK": {
         "Country": "Macedonia",
-        "Artist": "Toše Proeski",
+        "Artist": "Tose Proeski",
         "Song": "Life",
         "GF": "14",
         "SF": "10",
-        "Performance": ""
+        "Performance": "https://youtu.be/5_NX0usepUI"
       },
       "MT": {
         "Country": "Malta",
@@ -6800,17 +6800,17 @@
       },
       "RO": {
         "Country": "Romania",
-        "Artist": "Sanda",
+        "Artist": "Sanda Ladosi",
         "Song": "I Admit",
         "SF": "18",
-        "Performance": ""
+        "Performance": "https://youtu.be/1QwC2gsmGkA"
       },
       "RU": {
         "Country": "Russia",
         "Artist": "Julia Savicheva",
         "Song": "Believe Me",
         "GF": "11",
-        "Performance": ""
+        "Performance": "https://youtu.be/Cs76CYGjfIs"
       },
       "CS": {
         "Country": "Serbia and Montenegro",
@@ -7038,7 +7038,7 @@
         "Artist": "Sertab Erener",
         "Song": "Everyway That I Can",
         "GF": "1",
-        "Performance": ""
+        "Performance": "https://youtu.be/j0_QrKnqd5E"
       },
       "UA": {
         "Country": "Ukraine",
@@ -7145,7 +7145,7 @@
         "Artist": "Marie N",
         "Song": "I Wanna",
         "GF": "1",
-        "Performance": ""
+        "Performance": "https://youtu.be/_M-w89U8TEU"
       },
       "LT": {
         "Country": "Lithuania",
@@ -7252,7 +7252,7 @@
         "Artist": "Tanel Padar, Dave Benton & 2XL",
         "Song": "Everybody",
         "GF": "1",
-        "Performance": ""
+        "Performance": "https://youtu.be/92TSUlqzFi8"
       },
       "FR": {
         "Country": "France",
@@ -7420,9 +7420,9 @@
       "DK": {
         "Country": "Denmark",
         "Artist": "Olsen Brothers",
-        "Song": "Fly on the Wings of Love",
+        "Song": "Fly On The Wings of Love",
         "GF": "1",
-        "Performance": ""
+        "Performance": "https://youtu.be/JF8fkHK0AWs"
       },
       "EE": {
         "Country": "Estonia",
