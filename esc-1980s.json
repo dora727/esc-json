@@ -1,0 +1,1422 @@
+{
+  "1989": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Thomas Forstner",
+      "Song": "Nur ein Lied",
+      "GF": "5",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Ingeborg",
+      "Song": "Door de wind",
+      "GF": "19",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Fani Polymeri & Yiannis Savvidakis",
+      "Song": "Apopse as vrethoume",
+      "GF": "11",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Birthe Kjær",
+      "Song": "Vi maler byen rød",
+      "GF": "3",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Anneli Saaristo",
+      "Song": "La dolce vita",
+      "GF": "7",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Nathalie Pâque",
+      "Song": "J'ai volé la vie",
+      "GF": "8",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Nino de Angelo",
+      "Song": "Flieger",
+      "GF": "14",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Mariana",
+      "Song": "To diko sou asteri",
+      "GF": "9",
+      "Performance": ""
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "Daníel Ágúst",
+      "Song": "Það sem enginn sér",
+      "GF": "22",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Kiev Connolly & The Missing Passengers",
+      "Song": "The Real Me",
+      "GF": "18",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Gili & Galit",
+      "Song": "Derekh Hamelekh",
+      "GF": "12",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Anna Oxa & Fausto Leali",
+      "Song": "Avrei voluto",
+      "GF": "9",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Park Café",
+      "Song": "Monsieur",
+      "GF": "20",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Justine Pelmelay",
+      "Song": "Blijf zoals je bent",
+      "GF": "15",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Britt Synnøve",
+      "Song": "Venners nærhet",
+      "GF": "17",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Da Vinci",
+      "Song": "Conquistador",
+      "GF": "16",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Nina",
+      "Song": "Nacida para amar",
+      "GF": "6",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Tommy Nilsson",
+      "Song": "En dag",
+      "GF": "4",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Furbaz",
+      "Song": "Viver senza tei",
+      "GF": "13",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Pan",
+      "Song": "Bana Bana",
+      "GF": "21",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Live Report",
+      "Song": "Why Do I Always Get It Wrong?",
+      "GF": "2",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Riva",
+      "Song": "Rock Me",
+      "GF": "1",
+      "Performance": ""
+    }
+  },
+  "1988": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Wilfried",
+      "Song": "Lisa Mona Lisa",
+      "GF": "21",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Reynaert",
+      "Song": "Laissez briller le soleil",
+      "GF": "18",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Hot Eyes",
+      "Song": "Ka' du se hva' jeg sa'?",
+      "GF": "3",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Boulevard",
+      "Song": "Nauravat silmät muistetaan",
+      "GF": "20",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Gérard Lenorman",
+      "Song": "Chanteur de charme",
+      "GF": "10",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Maxi & Chris Garden",
+      "Song": "Lied für einen Freund",
+      "GF": "14",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Afroditi Frida",
+      "Song": "Clown",
+      "GF": "17",
+      "Performance": ""
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "Beathoven",
+      "Song": "Þú og þeir (Sókrates)",
+      "GF": "16",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Jump the Gun",
+      "Song": "Take Him Home",
+      "GF": "8",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Yardena Arazi",
+      "Song": "Ben Adam",
+      "GF": "7",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Luca Barbarossa",
+      "Song": "Vivo (Ti scrivo)",
+      "GF": "12",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Lara Fabian",
+      "Song": "Croire",
+      "GF": "4",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Gerard Joling",
+      "Song": "Shangri-La",
+      "GF": "9",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Karoline Krüger",
+      "Song": "For vår jord",
+      "GF": "5",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Dora",
+      "Song": "Voltarei",
+      "GF": "18",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "La Década Prodigiosa",
+      "Song": "La chica que yo quiero (Made in Spain)",
+      "GF": "11",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Tommy Körberg",
+      "Song": "Stad i ljus",
+      "GF": "12",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Céline Dion",
+      "Song": "Ne partez pas sans moi",
+      "GF": "1",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "MFÖ",
+      "Song": "Sufi",
+      "GF": "15",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Scott Fitzgerald",
+      "Song": "Go",
+      "GF": "2",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Srebrna Krila",
+      "Song": "Mangup",
+      "GF": "6",
+      "Performance": ""
+    }
+  },
+  "1987": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Gary Lux",
+      "Song": "Nur noch Gefühl",
+      "GF": "20",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Liliane Saint-Pierre",
+      "Song": "Soldiers of Love",
+      "GF": "11",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Alexia",
+      "Song": "Aspro-mavro",
+      "GF": "7",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Anne-Cathrine Herdorf & Bandjo",
+      "Song": "En lille melodi",
+      "GF": "5",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Vicky Rosti & Boulevard",
+      "Song": "Sata salamaa",
+      "GF": "15",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Christine Minier",
+      "Song": "Les mots d'amour n'ont pas de dimanche",
+      "GF": "14",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Wind",
+      "Song": "Laß die Sonne in dein Herz",
+      "GF": "2",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Bang",
+      "Song": "Stop",
+      "GF": "10",
+      "Performance": ""
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "Halla Margrét",
+      "Song": "Hægt og hljótt",
+      "GF": "16",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Johnny Logan",
+      "Song": "Hold Me Now",
+      "GF": "1",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Lazy Bums",
+      "Song": "Shir Habatlanim",
+      "GF": "8",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Umberto Tozzi & Raf",
+      "Song": "Gente di mare",
+      "GF": "3",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Plastic Bertrand",
+      "Song": "Amour, Amour",
+      "GF": "21",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Marcha",
+      "Song": "Rechtop in de wind",
+      "GF": "5",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Kate Gulbrandsen",
+      "Song": "Mitt liv",
+      "GF": "9",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Nevada",
+      "Song": "Neste barco à vela",
+      "GF": "18",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Patricia Kraus",
+      "Song": "No estás solo",
+      "GF": "19",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Lotta Engberg",
+      "Song": "Boogaloo",
+      "GF": "12",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Carol Rich",
+      "Song": "Moitié, moitié",
+      "GF": "17",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Seyyal Taner & Lokomotif",
+      "Song": "Şarkım Sevgi Üstüne",
+      "GF": "22",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Rikki",
+      "Song": "Only the Light",
+      "GF": "13",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Novi Fosili",
+      "Song": "Ja sam za ples",
+      "GF": "4",
+      "Performance": ""
+    }
+  },
+  "1986": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Timna Brauer",
+      "Song": "Die Zeit ist einsam",
+      "GF": "18",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Sandra Kim",
+      "Song": "J'aime la vie",
+      "GF": "1",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Elpida",
+      "Song": "Tora zo",
+      "GF": "20",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Lise Haavik",
+      "Song": "Du er fuld af løgn",
+      "GF": "6",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Kari Kuivalainen",
+      "Song": "Never the End",
+      "GF": "15",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Cocktail Chic",
+      "Song": "Européennes",
+      "GF": "17",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Ingrid Peters",
+      "Song": "Über die Brücke geh'n",
+      "GF": "8",
+      "Performance": ""
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "ICY",
+      "Song": "Gleðibankinn",
+      "GF": "16",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Luv Bug",
+      "Song": "You Can Count on Me",
+      "GF": "4",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Moti Giladi & Sarai Tzuriel",
+      "Song": "Yavo Yom",
+      "GF": "19",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Sherisse Laurence",
+      "Song": "L'amour de ma vie",
+      "GF": "3",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Frizzle Sizzle",
+      "Song": "Alles heeft ritme",
+      "GF": "13",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Ketil Stokkan",
+      "Song": "Romeo",
+      "GF": "12",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Dora",
+      "Song": "Não sejas mau para mim",
+      "GF": "14",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Cadillac",
+      "Song": "Valentino",
+      "GF": "10",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Monica Törnell & Lasse Holm",
+      "Song": "E' de' det här du kallar kärlek?",
+      "GF": "5",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Daniela Simons",
+      "Song": "Pas pour moi",
+      "GF": "2",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Klips ve Onlar",
+      "Song": "Halley",
+      "GF": "9",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Ryder",
+      "Song": "Runner in the Night",
+      "GF": "7",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Doris Dragović",
+      "Song": "Željo moja",
+      "GF": "11",
+      "Performance": ""
+    }
+  },
+  "1985": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Gary Lux",
+      "Song": "Kinder dieser Welt",
+      "GF": "8",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Linda Lepomme",
+      "Song": "Laat me nu gaan",
+      "GF": "19",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Lia Vissi",
+      "Song": "To katalava arga",
+      "GF": "16",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Hot Eyes",
+      "Song": "Sku' du spørg' fra no'en?",
+      "GF": "11",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Sonja Lumme",
+      "Song": "Eläköön elämä",
+      "GF": "9",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Roger Bens",
+      "Song": "Femme dans ses rêves aussi",
+      "GF": "10",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Wind",
+      "Song": "Für alle",
+      "GF": "2",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Takis Biniaris",
+      "Song": "Miazoume",
+      "GF": "16",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Maria Christian",
+      "Song": "Wait Until the Weekend Comes",
+      "GF": "6",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Izhar Cohen",
+      "Song": "Olé, Olé",
+      "GF": "5",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Al Bano & Romina Power",
+      "Song": "Magic Oh Magic",
+      "GF": "7",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Margo, Franck Olivier, Diane Solomon, Ireen Sheer, Chris & Malcolm Roberts",
+      "Song": "Children, Kinder, Enfants",
+      "GF": "13",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Bobbysocks!",
+      "Song": "La det swinge",
+      "GF": "1",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Adelaide",
+      "Song": "Penso em ti, eu sei",
+      "GF": "18",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Paloma San Basilio",
+      "Song": "La fiesta terminó",
+      "GF": "14",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Kikki Danielsson",
+      "Song": "Bra vibrationer",
+      "GF": "3",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Mariella Farré & Pino Gasparini",
+      "Song": "Piano, piano",
+      "GF": "12",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "MFÖ",
+      "Song": "Didai didai dai",
+      "GF": "14",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Vikki",
+      "Song": "Love Is",
+      "GF": "4",
+      "Performance": ""
+    }
+  },
+  "1984": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Anita",
+      "Song": "Einfach weg",
+      "GF": "19",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Jacques Zegers",
+      "Song": "Avanti la vie",
+      "GF": "5",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Andy Paul",
+      "Song": "Anna Maria Lena",
+      "GF": "15",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Hot Eyes",
+      "Song": "Det' lige det",
+      "GF": "4",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Kirka",
+      "Song": "Hengaillaan",
+      "GF": "9",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Annick Thoumazeau",
+      "Song": "Autant d'amoureux que d'étoiles",
+      "GF": "8",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Mary Roos",
+      "Song": "Aufrecht geh'n",
+      "GF": "13",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Linda Martin",
+      "Song": "Terminal 3",
+      "GF": "2",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Alice & Battiato",
+      "Song": "I treni di Tozeur",
+      "GF": "5",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Sophie Carle",
+      "Song": "100% d'amour",
+      "GF": "10",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Maribelle",
+      "Song": "Ik hou van jou",
+      "GF": "13",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Dollie de Luxe",
+      "Song": "Lenge leve livet",
+      "GF": "17",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Maria Guinot",
+      "Song": "Silêncio e tanta gente",
+      "GF": "11",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Bravo",
+      "Song": "Lady, Lady",
+      "GF": "3",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Herreys",
+      "Song": "Diggi-Loo Diggi-Ley",
+      "GF": "1",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Rainy Day",
+      "Song": "Welche Farbe hat der Sonnenschein?",
+      "GF": "16",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Beş Yıl Önce, On Yıl Sonra",
+      "Song": "Halay",
+      "GF": "12",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Belle and the Devotions",
+      "Song": "Love Games",
+      "GF": "7",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Vlado & Isolda",
+      "Song": "Ciao, amore",
+      "GF": "18",
+      "Performance": ""
+    }
+  },
+  "1983": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Westend",
+      "Song": "Hurricane",
+      "GF": "9",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Pas de Deux",
+      "Song": "Rendez-vous",
+      "GF": "18",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Stavros & Constantina",
+      "Song": "I agapi akoma zi",
+      "GF": "16",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Gry Johansen",
+      "Song": "Kloden drejer",
+      "GF": "17",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Ami Aspelund",
+      "Song": "Fantasiaa",
+      "GF": "11",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Guy Bonnet",
+      "Song": "Vivre",
+      "GF": "8",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Hoffmann & Hoffmann",
+      "Song": "Rücksicht",
+      "GF": "5",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Kristie Stassinopoulou",
+      "Song": "Mou les",
+      "GF": "14",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Ofra Haza",
+      "Song": "Hi",
+      "GF": "2",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Riccardo Fogli",
+      "Song": "Per Lucia",
+      "GF": "11",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Corinne Hermès",
+      "Song": "Si la vie est cadeau",
+      "GF": "1",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Bernadette",
+      "Song": "Sing Me a Song",
+      "GF": "7",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Jahn Teigen",
+      "Song": "Do Re Mi",
+      "GF": "9",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Armando Gama",
+      "Song": "Esta balada que te dou",
+      "GF": "13",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Remedios Amaya",
+      "Song": "¿Quién maneja mi barca?",
+      "GF": "19",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Carola",
+      "Song": "Främling",
+      "GF": "3",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Mariella Farré",
+      "Song": "Io così non ci sto",
+      "GF": "15",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Çetin Alp & The Short Waves",
+      "Song": "Opera",
+      "GF": "19",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Sweet Dreams",
+      "Song": "I'm Never Giving Up",
+      "GF": "6",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Danijel",
+      "Song": "Džuli",
+      "GF": "4",
+      "Performance": ""
+    }
+  },
+  "1982": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Mess",
+      "Song": "Sonntag",
+      "GF": "9",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Stella",
+      "Song": "Si tu aimes ma musique",
+      "GF": "4",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Anna Vissi",
+      "Song": "Mono i agapi",
+      "GF": "5",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Brixx",
+      "Song": "Video, Video",
+      "GF": "17",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Kojo",
+      "Song": "Nuku pommiin",
+      "GF": "18",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Nicole",
+      "Song": "Ein bißchen Frieden",
+      "GF": "1",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "The Duskeys",
+      "Song": "Here Today Gone Tomorrow",
+      "GF": "11",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Avi Toledano",
+      "Song": "Hora",
+      "GF": "2",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Svetlana",
+      "Song": "Cours après le temps",
+      "GF": "6",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Bill van Dijk",
+      "Song": "Jij en ik",
+      "GF": "16",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Jahn Teigen & Anita Skorgan",
+      "Song": "Adieu",
+      "GF": "12",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Doce",
+      "Song": "Bem bom",
+      "GF": "13",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Lucía",
+      "Song": "Él",
+      "GF": "10",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Chips",
+      "Song": "Dag efter dag",
+      "GF": "8",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Arlette Zola",
+      "Song": "Amour on t'aime",
+      "GF": "3",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Neco",
+      "Song": "Hani?",
+      "GF": "15",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Bardo",
+      "Song": "One Step Further",
+      "GF": "7",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Aska",
+      "Song": "Halo, Halo",
+      "GF": "14",
+      "Performance": ""
+    }
+  },
+  "1981": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Marty Brem",
+      "Song": "Wenn du da bist",
+      "GF": "17",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Emly Starr",
+      "Song": "Samson",
+      "GF": "13",
+      "Performance": ""
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Island",
+      "Song": "Monika",
+      "GF": "6",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Tommy Seebach & Debbie Cameron",
+      "Song": "Krøller eller ej",
+      "GF": "11",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Riki Sorsa",
+      "Song": "Reggae OK",
+      "GF": "16",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Jean Gabilou",
+      "Song": "Humanahum",
+      "GF": "3",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Lena Valaitis",
+      "Song": "Johnny Blue",
+      "GF": "2",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Yiannis Dimitras",
+      "Song": "Feggari kalokerino",
+      "GF": "8",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Sheeba",
+      "Song": "Horoscopes",
+      "GF": "5",
+      "Performance": ""
+    },
+    "IL": {
+      "Country": "Israel",
+      "Artist": "Hakol Over Habibi",
+      "Song": "Halayla",
+      "GF": "7",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Jean-Claude Pascal",
+      "Song": "C'est peut-être pas l'Amérique",
+      "GF": "11",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Linda Williams",
+      "Song": "Het is een wonder",
+      "GF": "9",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Finn Kalvik",
+      "Song": "Aldri i livet",
+      "GF": "20",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Carlos Paião",
+      "Song": "Playback",
+      "GF": "18",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Bacchelli",
+      "Song": "Y sólo tú",
+      "GF": "14",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Björn Skifs",
+      "Song": "Fångad i en dröm",
+      "GF": "10",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Peter, Sue & Marc",
+      "Song": "Io senza te",
+      "GF": "4",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Modern Folk Üçlüsü & Ayşegül",
+      "Song": "Dönme Dolap",
+      "GF": "18",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Bucks Fizz",
+      "Song": "Making Your Mind Up",
+      "GF": "1",
+      "Performance": ""
+    },
+    "YU": {
+      "Country": "Yugoslavia",
+      "Artist": "Seid Memić Vajta",
+      "Song": "Lejla",
+      "GF": "15",
+      "Performance": ""
+    }
+  },
+  "1980": {
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Blue Danube",
+      "Song": "Du bist Musik",
+      "GF": "8",
+      "Performance": ""
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Telex",
+      "Song": "Euro-Vision",
+      "GF": "17",
+      "Performance": ""
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Bamses Venner",
+      "Song": "Tænker altid på dig",
+      "GF": "14",
+      "Performance": ""
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Vesa-Matti Loiri",
+      "Song": "Huilumies",
+      "GF": "19",
+      "Performance": ""
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Profil",
+      "Song": "Hé, hé M'sieurs dames",
+      "GF": "11",
+      "Performance": ""
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Katja Ebstein",
+      "Song": "Theater",
+      "GF": "2",
+      "Performance": ""
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Anna Vissi & The Epikouri",
+      "Song": "Autostop",
+      "GF": "13",
+      "Performance": ""
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Johnny Logan",
+      "Song": "What's Another Year",
+      "GF": "1",
+      "Performance": ""
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Alan Sorrenti",
+      "Song": "Non so che darei",
+      "GF": "6",
+      "Performance": ""
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Sophie & Magaly",
+      "Song": "Papa Pingouin",
+      "GF": "9",
+      "Performance": ""
+    },
+    "MA": {
+      "Country": "Morocco",
+      "Artist": "Samira Bensaïd",
+      "Song": "Bitaqat Hob",
+      "GF": "18",
+      "Performance": ""
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Maggie MacNeal",
+      "Song": "Amsterdam",
+      "GF": "5",
+      "Performance": ""
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Sverre Kjelsberg & Mattis Hætta",
+      "Song": "Sámiid ædnan",
+      "GF": "16",
+      "Performance": ""
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "José Cid",
+      "Song": "Um grande, grande amor",
+      "GF": "7",
+      "Performance": ""
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Trigo Limpio",
+      "Song": "Quédate esta noche",
+      "GF": "12",
+      "Performance": ""
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Tomas Ledin",
+      "Song": "Just nu!",
+      "GF": "10",
+      "Performance": ""
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Paola",
+      "Song": "Cinéma",
+      "GF": "4",
+      "Performance": ""
+    },
+    "TR": {
+      "Country": "Turkey",
+      "Artist": "Ajda Pekkan",
+      "Song": "Pet'r Oil",
+      "GF": "15",
+      "Performance": ""
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Prima Donna",
+      "Song": "Love Enough for Two",
+      "GF": "3",
+      "Performance": ""
+    }
+  }
+}
