@@ -17,9 +17,9 @@
     "FR": {
       "Country": "France",
       "Artist": "Frida Boccara",
-      "Song": "Un jour, un enfant",
+      "Song": "Un Jour, Un Enfant",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/27YMkBlba68"
     },
     "DE": {
       "Country": "Germany",
@@ -59,9 +59,9 @@
     "NL": {
       "Country": "Netherlands",
       "Artist": "Lenny Kuhr",
-      "Song": "De troubadour",
+      "Song": "De Troubadour",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/0ctod7qBMeY"
     },
     "NO": {
       "Country": "Norway",
@@ -80,9 +80,9 @@
     "ES": {
       "Country": "Spain",
       "Artist": "Salomé",
-      "Song": "Vivo cantando",
+      "Song": "Vivo Cantando",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/POj0U2W6MnE"
     },
     "SE": {
       "Country": "Sweden",
@@ -103,7 +103,7 @@
       "Artist": "Lulu",
       "Song": "Boom Bang-a-Bang",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/BiTNkiD9uYk"
     },
     "YU": {
       "Country": "Yugoslavia",
@@ -189,7 +189,7 @@
       "Artist": "Odd Børre",
       "Song": "Stress",
       "GF": "13",
-      "Performance": ""
+      "Performance": "https://youtu.be/rLX2diZZ5TY"
     },
     "PT": {
       "Country": "Portugal",
@@ -203,14 +203,14 @@
       "Artist": "Massiel",
       "Song": "La, la, la",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/JhPAZOwEY0I"
     },
     "SE": {
       "Country": "Sweden",
-      "Artist": "Claes-Göran Hederström",
-      "Song": "Det börjar verka kärlek, banne mej",
+      "Artist": "Claes Göran Hederström",
+      "Song": "Det Börjar Verka Kärlek, Banne Mej",
       "GF": "5",
-      "Performance": ""
+      "Performance": "https://youtu.be/c1IzEh6aTXU"
     },
     "CH": {
       "Country": "Switzerland",
@@ -224,14 +224,14 @@
       "Artist": "Cliff Richard",
       "Song": "Congratulations",
       "GF": "2",
-      "Performance": ""
+      "Performance": "https://youtu.be/xronZJYB3Mg"
     },
     "YU": {
       "Country": "Yugoslavia",
-      "Artist": "Luči Capurso & Hamo Hajdarhodžić",
-      "Song": "Jedan dan",
+      "Artist": "Dubrovački Trubaduri",
+      "Song": "Jedan Dan",
       "GF": "7",
-      "Performance": ""
+      "Performance": "https://youtu.be/q44ysTj7wRc"
     }
   },
   "1967": {
@@ -343,9 +343,9 @@
     "GB": {
       "Country": "United Kingdom",
       "Artist": "Sandie Shaw",
-      "Song": "Puppet on a String",
+      "Song": "Puppet On A String",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/Cc1nCOzwm6E"
     },
     "YU": {
       "Country": "Yugoslavia",
@@ -361,7 +361,7 @@
       "Artist": "Udo Jürgens",
       "Song": "Merci, Chérie",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/CcRXKzog_lM"
     },
     "BE": {
       "Country": "Belgium",
@@ -543,9 +543,9 @@
     "LU": {
       "Country": "Luxembourg",
       "Artist": "France Gall",
-      "Song": "Poupée de cire, poupée de son",
+      "Song": "Poupée De Cire, Poupée De Son",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/PyFnDf8PvmU"
     },
     "MC": {
       "Country": "Monaco",
@@ -578,7 +578,7 @@
     "ES": {
       "Country": "Spain",
       "Artist": "Conchita Bautista",
-      "Song": "¡Qué bueno, qué bueno!",
+      "Song": "Qué bueno, qué bueno",
       "GF": "15",
       "Performance": ""
     },
@@ -657,9 +657,9 @@
     "IT": {
       "Country": "Italy",
       "Artist": "Gigliola Cinquetti",
-      "Song": "Non ho l'età",
+      "Song": "Non Ho L'Età",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/VfTfIVk19bw"
     },
     "LU": {
       "Country": "Luxembourg",
@@ -698,7 +698,7 @@
     },
     "ES": {
       "Country": "Spain",
-      "Artist": "Nelly, Tim & Tony",
+      "Artist": "TNT",
       "Song": "Caracola",
       "GF": "12",
       "Performance": ""
@@ -745,7 +745,7 @@
       "Artist": "Grethe & Jørgen Ingmann",
       "Song": "Dansevise",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/Gid2IrKa2R8"
     },
     "FI": {
       "Country": "Finland",
@@ -785,9 +785,9 @@
     "MC": {
       "Country": "Monaco",
       "Artist": "Françoise Hardy",
-      "Song": "L'amour s'en va",
+      "Song": "L'amour S'en Va",
       "GF": "5",
-      "Performance": ""
+      "Performance": "https://youtu.be/SFf1lNB4Uas"
     },
     "NL": {
       "Country": "Netherlands",
@@ -871,9 +871,9 @@
     "FR": {
       "Country": "France",
       "Artist": "Isabelle Aubret",
-      "Song": "Un premier amour",
+      "Song": "Un Premier Amour",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/aNGuIErg75A"
     },
     "DE": {
       "Country": "Germany",
@@ -919,7 +919,7 @@
     },
     "ES": {
       "Country": "Spain",
-      "Artist": "Victor Balaguer",
+      "Artist": "Víctor Balaguer",
       "Song": "Llámame",
       "GF": "13",
       "Performance": ""
@@ -1006,9 +1006,9 @@
     "LU": {
       "Country": "Luxembourg",
       "Artist": "Jean-Claude Pascal",
-      "Song": "Nous les amoureux",
+      "Song": "Nous Les Amoureux",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/W7jR8W2PNYk"
     },
     "MC": {
       "Country": "Monaco",
@@ -1094,7 +1094,7 @@
       "Artist": "Jacqueline Boyer",
       "Song": "Tom Pillibi",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/_yXB5l5Jdr4"
     },
     "DE": {
       "Country": "Germany",
@@ -1213,9 +1213,9 @@
     "NL": {
       "Country": "Netherlands",
       "Artist": "Teddy Scholten",
-      "Song": "Een beetje",
+      "Song": "Een Beetje",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/om6emizQS3A"
     },
     "SE": {
       "Country": "Sweden",
@@ -1264,9 +1264,9 @@
     "FR": {
       "Country": "France",
       "Artist": "André Claveau",
-      "Song": "Dors, mon amour",
+      "Song": "Dors, Mon Amour",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/EAiQaAL6wWw"
     },
     "DE": {
       "Country": "Germany",
@@ -1364,9 +1364,9 @@
     "NL": {
       "Country": "Netherlands",
       "Artist": "Corry Brokken",
-      "Song": "Net als toen",
+      "Song": "Net Als Toen",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/yPJqF8R1JTQ"
     },
     "CH": {
       "Country": "Switzerland",
@@ -1389,7 +1389,7 @@
       "Artist": "Lys Assia",
       "Song": "Refrain",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/9POvOONqAj0"
     },
     "BE-1": {
       "Country": "Belgium",
