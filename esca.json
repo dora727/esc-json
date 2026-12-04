@@ -1,0 +1,81 @@
+{
+  "2026": {
+    "BD": {
+      "Country": "Bangladesh",
+      "Artist": "Beatmosphere",
+      "Song": "Tumi Ele",
+      "GF": "11",
+      "Performance": "https://youtu.be/AKSQsQF6fek"
+    },
+    "BT": {
+      "Country": "Bhutan",
+      "Artist": "Nyendra",
+      "Song": "Lhayi Semo",
+      "GF": "6",
+      "Performance": "https://youtu.be/kis5nKAdhsM"
+    },
+    "KH": {
+      "Country": "Cambodia",
+      "Artist": "Monetrey",
+      "Song": "I Let You Go",
+      "GF": "10",
+      "Performance": "https://youtu.be/l0un99t7VTE"
+    },
+    "LA": {
+      "Country": "Laos",
+      "Artist": "Thinla",
+      "Song": "BAE",
+      "GF": "5",
+      "Performance": "https://youtu.be/4JpQcPTwYKA"
+    },
+    "MY": {
+      "Country": "Malaysia",
+      "Artist": "Aina Abdul",
+      "Song": "Bluest Sky",
+      "GF": "4",
+      "Performance": "https://youtu.be/wk6BMLVwGfY"
+    },
+    "MN": {
+      "Country": "Mongolia",
+      "Artist": "Beck",
+      "Song": "Chamguigeer (Without You)",
+      "GF": "8",
+      "Performance": "https://youtu.be/sjZD9c4mxXk"
+    },
+    "NP": {
+      "Country": "Nepal",
+      "Artist": "Pratik Himal Rai",
+      "Song": "Ananta Maya",
+      "GF": "9",
+      "Performance": "https://youtu.be/-v8vDtmEo4M"
+    },
+    "PH": {
+      "Country": "Philippines",
+      "Artist": "CARMELLE",
+      "Song": "Sobra-Sobra",
+      "GF": "1",
+      "Performance": "https://youtu.be/ccfIW1zsNdM"
+    },
+    "KR": {
+      "Country": "South Korea",
+      "Artist": "JUNHEE",
+      "Song": "DEEP DIVE",
+      "GF": "7",
+      "Performance": "https://youtu.be/6zaqlPoLsfQ"
+    },
+    "TH": {
+      "Country": "Thailand",
+      "Artist": "MANG x DAOU",
+      "Song": "Aroma",
+      "GF": "2",
+      "Performance": "https://youtu.be/V96Bd3Bqt60"
+    },
+    "VN": {
+      "Country": "Vietnam",
+      "Artist": "Tóc Tiên",
+      "Song": "EM TIÊN",
+      "GF": "3",
+      "Performance": "https://youtu.be/4flXEWQe_rs"
+    }
+  }
+}
