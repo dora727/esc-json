@@ -40,7 +40,7 @@
       "Artist": "Dschinghis Khan",
       "Song": "Dschinghis Khan",
       "GF": "4",
-      "Performance": ""
+      "Performance": "https://youtu.be/MENFJQ9wz6k"
     },
     "GR": {
       "Country": "Greece",
@@ -58,10 +58,10 @@
     },
     "IL": {
       "Country": "Israel",
-      "Artist": "Milk and Honey",
+      "Artist": "Milk & Honey with Gali Atari",
       "Song": "Hallelujah",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/vvmHIhhlzOA"
     },
     "IT": {
       "Country": "Italy",
@@ -108,16 +108,16 @@
     "ES": {
       "Country": "Spain",
       "Artist": "Betty Missiego",
-      "Song": "Su canción",
+      "Song": "Su Canción",
       "GF": "2",
-      "Performance": ""
+      "Performance": "https://youtu.be/crpdPsMchws"
     },
     "SE": {
       "Country": "Sweden",
       "Artist": "Ted Gärdestad",
       "Song": "Satellit",
       "GF": "17",
-      "Performance": ""
+      "Performance": "https://youtu.be/4sgYzRYmYdc"
     },
     "CH": {
       "Country": "Switzerland",
@@ -193,10 +193,10 @@
     },
     "IL": {
       "Country": "Israel",
-      "Artist": "Izhar Cohen & the Alphabeta",
+      "Artist": "Izhar Cohen & The Alphabeta",
       "Song": "A-Ba-Ni-Bi",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/uFd5nk2sXow"
     },
     "IT": {
       "Country": "Italy",
@@ -301,9 +301,9 @@
     "FR": {
       "Country": "France",
       "Artist": "Marie Myriam",
-      "Song": "L'oiseau et l'enfant",
+      "Song": "L'oiseau Et L'enfant",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/bybdhTg_g20"
     },
     "DE": {
       "Country": "Germany",
@@ -357,9 +357,9 @@
     "NL": {
       "Country": "Netherlands",
       "Artist": "Heddy Lester",
-      "Song": "De mallemolen",
+      "Song": "De Mallemolen",
       "GF": "12",
-      "Performance": ""
+      "Performance": "https://youtu.be/B27TwLxbWms"
     },
     "NO": {
       "Country": "Norway",
@@ -520,9 +520,9 @@
     "GB": {
       "Country": "United Kingdom",
       "Artist": "Brotherhood of Man",
-      "Song": "Save Your Kisses for Me",
+      "Song": "Save Your Kisses For Me",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/5yJUi6ke71I"
     },
     "YU": {
       "Country": "Yugoslavia",
@@ -606,9 +606,9 @@
     "NL": {
       "Country": "Netherlands",
       "Artist": "Teach-In",
-      "Song": "Ding-a-dong",
+      "Song": "Ding-A-Dong",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/jqqJvMTNeq4"
     },
     "NO": {
       "Country": "Norway",
@@ -764,7 +764,7 @@
       "Artist": "ABBA",
       "Song": "Waterloo",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/kfYp3HLHuA4"
     },
     "CH": {
       "Country": "Switzerland",
@@ -778,7 +778,7 @@
       "Artist": "Olivia Newton-John",
       "Song": "Long Live Love",
       "GF": "4",
-      "Performance": ""
+      "Performance": "https://youtu.be/1eOMLWh0YIE"
     },
     "YU": {
       "Country": "Yugoslavia",
@@ -791,10 +791,10 @@
   "1973": {
     "BE": {
       "Country": "Belgium",
-      "Artist": "Nicole & Hugo",
+      "Artist": "Nicole and Hugo",
       "Song": "Baby, Baby",
       "GF": "17",
-      "Performance": ""
+      "Performance": "https://youtu.be/RrFvCYa05pk"
     },
     "FI": {
       "Country": "Finland",
@@ -841,9 +841,9 @@
     "LU": {
       "Country": "Luxembourg",
       "Artist": "Anne-Marie David",
-      "Song": "Tu te reconnaîtras",
+      "Song": "Tu Te Reconnaîtras",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/vfgR0sXxVWA"
     },
     "MC": {
       "Country": "Monaco",
@@ -897,9 +897,9 @@
     "GB": {
       "Country": "United Kingdom",
       "Artist": "Cliff Richard",
-      "Song": "Power to All Our Friends",
+      "Song": "Power To All Our Friends",
       "GF": "3",
-      "Performance": ""
+      "Performance": "https://youtu.be/wZzg3eUo6g8"
     },
     "YU": {
       "Country": "Yugoslavia",
@@ -962,9 +962,9 @@
     "LU": {
       "Country": "Luxembourg",
       "Artist": "Vicky Leandros",
-      "Song": "Après toi",
+      "Song": "Après Toi",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/52W1665yI1Y"
     },
     "MT": {
       "Country": "Malta",
@@ -1104,9 +1104,9 @@
     "MC": {
       "Country": "Monaco",
       "Artist": "Séverine",
-      "Song": "Un banc, un arbre, une rue",
+      "Song": "Un Banc, Un Arbre, Une Rue",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/JQUC9TycGWU"
     },
     "NL": {
       "Country": "Netherlands",
@@ -1178,7 +1178,7 @@
       "Artist": "Guy Bonnet",
       "Song": "Marie-Blanche",
       "GF": "4",
-      "Performance": ""
+      "Performance": "https://youtu.be/r3c9eeVsqCk"
     },
     "DE": {
       "Country": "Germany",
@@ -1192,7 +1192,7 @@
       "Artist": "Dana",
       "Song": "All Kinds of Everything",
       "GF": "1",
-      "Performance": ""
+      "Performance": "https://youtu.be/sZ8W9oOgjM4"
     },
     "IT": {
       "Country": "Italy",
@@ -1227,7 +1227,7 @@
       "Artist": "Julio Iglesias",
       "Song": "Gwendolyne",
       "GF": "4",
-      "Performance": ""
+      "Performance": "https://youtu.be/DQl29FqrE4g"
     },
     "CH": {
       "Country": "Switzerland",
