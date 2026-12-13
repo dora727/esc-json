@@ -1,0 +1,311 @@
+{
+  "2023": {
+    "AL": {
+      "Country": "Albania",
+      "Artist": "Albina & Familja Kelmendi",
+      "Song": ["My Number One", "Duje"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=lxVH65EPG4E",
+        "https://www.youtube.com/watch?v=4JLj6A-BWos"
+      ]
+    },
+    "AM": {
+      "Country": "Armenia",
+      "Artist": "Brunette",
+      "Song": ["Amar Pelos Dois", "Future Lover"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=Eyif39SDUwM",
+        "https://www.youtube.com/watch?v=W0TvGO4q7Fc"
+      ]
+    },
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Teya & Salena",
+      "Song": ["Who The Hell is Edgar? (Acoustic)", "Eurovision Medley"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=FwMlYmubQM8",
+        "https://www.youtube.com/watch?v=oE8QTRcnXnI"
+      ]
+    },
+    "AU": {
+      "Country": "Australia",
+      "Artist": "Voyager",
+      "Song": ["Break A Broken Heart", "Promise (House Mix)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=SgjSdB84FoE",
+        "https://www.youtube.com/watch?v=IqGM_8Nn3D0"
+      ]
+    },
+    "AZ": {
+      "Country": "Azerbaijan",
+      "Artist": "TuralTuranX",
+      "Song": ["Gəl Ey Səhər", "Tell Me More (Acoustic)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=7sPd5yTg1BQ",
+        "https://www.youtube.com/watch?v=_ZVTKbVsuAI"
+      ]
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Gustaph",
+      "Song": ["Because of You (Acoustic)", "Where Are You?"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=YjPmFF6yLdo",
+        "https://www.youtube.com/watch?v=UAzWr9VqOQo"
+      ]
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Remo Forrer feat. Luca Hänni",
+      "Song": ["She Got Me", "Watergun (Acoustic)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=0cQXfXFYICw",
+        "https://www.youtube.com/watch?v=8DQF09cco-U"
+      ]
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Andrew Lambrou",
+      "Song": [
+        "Molitva",
+        "Break A Broken Heart (Acoustic at the National Theatre of Cyprus)",
+        "Break A Broken Heart (acoustic alternate version)"
+      ],
+      "Performance": [
+        "https://www.youtube.com/watch?v=c4dufv0sCSM",
+        "https://www.youtube.com/watch?v=72RFijCZoWY",
+        "https://www.youtube.com/watch?v=jXJxRywqM-E"
+      ]
+    },
+    "CZ": {
+      "Country": "Czechia",
+      "Artist": "Vesna",
+      "Song": "My Sister's Crown (Alternate version)",
+      "Performance": "https://www.youtube.com/watch?v=jyW6eOr8D-0"
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Lord Of The Lost",
+      "Song": ["One Last Song", "Satellite", "Blood & Glitter (Acoustic)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=JefXBxvPElE",
+        "https://www.youtube.com/watch?v=VCYNKEcHPbg",
+        "https://www.youtube.com/watch?v=jZeEpkan4zQ"
+      ]
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Reiley",
+      "Song": "Breaking My Heart (Acoustic)",
+      "Performance": "https://www.youtube.com/watch?v=kgF8DurSW2M"
+    },
+    "EE": {
+      "Country": "Estonia",
+      "Artist": "Alika",
+      "Song": ["Arcade", "Bridges (Acoustic)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=gokmUm_hojk",
+        "https://www.youtube.com/watch?v=lCvjGokGNFg"
+      ]
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Blanca Paloma",
+      "Song": ["Eaea (Live)", "Secreto de Agua (Benidorm Fest 2022)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=j4TOA5jd-XY",
+        "https://www.youtube.com/watch?v=4tT63boFwCk"
+      ]
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Käärijä",
+      "Song": "Cha Cha Cha (Reggae Mix)",
+      "Performance": "https://www.youtube.com/watch?v=E7kcydKIfO8"
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "La Zarra",
+      "Song": ["Évidemment (Acoustic)", "L'Oiseau et l'Enfant"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=8Nh8R-N8Igs",
+        "https://www.youtube.com/watch?v=OtwqGiokM3E"
+      ]
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Mae Muller",
+      "Song": ["I Wrote A Song (The Glory)", "SOS"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=U4QMaYEWw8Y",
+        "https://www.youtube.com/watch?v=5AuJRlAF9dk"
+      ]
+    },
+    "GE": {
+      "Country": "Georgia",
+      "Artist": "Iru",
+      "Song": "Echo (Acoustic)",
+      "Performance": "https://www.youtube.com/watch?v=Ub_bwvOnxYU"
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Victor Vernicos",
+      "Song": ["What They Say (Acoustic)", "The Winner Takes It All"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=sLdOzS0bJDc",
+        "https://www.youtube.com/watch?v=1fqCg9AfV7I"
+      ]
+    },
+    "HR": {
+      "Country": "Croatia",
+      "Artist": "Let 3",
+      "Song": "Mama ŠČ! (Live)",
+      "Performance": "https://www.youtube.com/watch?v=saXlIVodOLM"
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Wild Youth",
+      "Song": "We Are One (Acoustic)",
+      "Performance": "https://www.youtube.com/watch?v=H5l3BroPYmA"
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "Diljá feat. Choir of Lindakirkja",
+      "Song": ["Hallelujah", "Hold Me Closer", "Power (Acoustic)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=5sYds_B9aoQ",
+        "https://www.youtube.com/watch?v=HEi0X-lDreA",
+        "https://www.youtube.com/watch?v=xG5NOksBynY"
+      ]
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Marco Mengoni",
+      "Song": ["Mi Fiderò", "Luce"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=cWsDzLIQp3s",
+        "https://www.youtube.com/watch?v=NcAKwbFN51I"
+      ]
+    },
+    "LT": {
+      "Country": "Lithuania",
+      "Artist": "Monika Linkytė",
+      "Song": ["1944", "Stay"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=_2XftBvfzao",
+        "https://www.youtube.com/watch?v=jS1eAwm1Sfs"
+      ]
+    },
+    "LV": {
+      "Country": "Latvia",
+      "Artist": "Sudden Lights",
+      "Song": ["Aijā (Acoustic)", "Backwards In Time"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=eC0wi6paCLQ",
+        "https://www.youtube.com/watch?v=Y6NAgAn3ZFc"
+      ]
+    },
+    "MD": {
+      "Country": "Moldova",
+      "Artist": "Pasha Parfeni feat. Capela Corală Moldova",
+      "Song": ["Soarele și Luna", "Soarele şi Luna (Fireside version)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=HHzt39dJnd8",
+        "https://www.youtube.com/watch?v=rzU3jlJ0N14"
+      ]
+    },
+    "MT": {
+      "Country": "Malta",
+      "Artist": "The Busker",
+      "Song": ["Dance (Our Own Party) (Orchestral version)", "Loose"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=BsLE9H7taWM",
+        "https://www.youtube.com/watch?v=TXbJdFHbHnM"
+      ]
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Mia Nicolai & Dion Cooper",
+      "Song": ["The Loneliest", "Burning Daylight (Remix)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=QsFOSPoa7AE",
+        "https://www.youtube.com/watch?v=6OuJo85hxKI"
+      ]
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Alessandra",
+      "Song": "Queen of Kings (Acoustic)",
+      "Performance": "https://www.youtube.com/watch?v=dzr9n3p8GYk"
+    },
+    "PL": {
+      "Country": "Poland",
+      "Artist": "Blanka",
+      "Song": ["Solo (Acoustic)", "Satellite"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=Fitsis8zCzs",
+        "https://www.youtube.com/watch?v=--Oh3sKxDqc"
+      ]
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Mimicat",
+      "Song": ["Ai Coração (Acoustic)", "Nobody Knows"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=uP5LH_k-7DE",
+        "https://www.youtube.com/watch?v=V9-srHRg5WI"
+      ]
+    },
+    "RO": {
+      "Country": "Romania",
+      "Artist": "Theodor Andrei",
+      "Song": ["Eurovision Medley", "D.G.T. (Off and On) (Theodor's Jam)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=ySJgBNexjnU",
+        "https://www.youtube.com/watch?v=o0OCOrdg-vg"
+      ]
+    },
+    "RS": {
+      "Country": "Serbia",
+      "Artist": "Luke Black",
+      "Song": "Samo Mi Se Spava (Acoustic)",
+      "Performance": "https://www.youtube.com/watch?v=R3OzCm3WAIU"
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Loreen",
+      "Song": ["Euphoria (Acoustic)", "Tattoo (Acoustic)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=SkDrYYMGCNY",
+        "https://www.youtube.com/watch?v=zwgY1D4yme4"
+      ]
+    },
+    "SI": {
+      "Country": "Slovenia",
+      "Artist": "Joker Out",
+      "Song": ["Flowers", "Carpe Diem (Party Version)"],
+      "Performance": [
+        "https://www.youtube.com/watch?v=UO52Un5t4GU",
+        "https://www.youtube.com/watch?v=-0x2tBEefZM"
+      ]
+    },
+    "SM": {
+      "Country": "San Marino",
+      "Artist": "Piqued Jacks",
+      "Song": [
+        "Like An Animal (Unplugged In The Bathroom)",
+        "Sunflower (Unplugged At Grandma's)"
+      ],
+      "Performance": [
+        "https://www.youtube.com/watch?v=XEPd0-Y-n3A",
+        "https://www.youtube.com/watch?v=ADOoCvS3Vwk"
+      ]
+    },
+    "UA": {
+      "Country": "Ukraine",
+      "Artist": "TVORCHI",
+      "Song": "Heart Of Steel (Remix)",
+      "Performance": "https://www.youtube.com/watch?v=EhG-sf8lOPY"
+    }
+  }
+}
