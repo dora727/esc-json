@@ -125,6 +125,7 @@
       <button class="tab-btn active" data-contest="ESC">ESC</button>
       <button class="tab-btn" data-contest="JESC">JESC</button>
       <button class="tab-btn" data-contest="ESCA">ESCA</button>
+      <button class="tab-btn" data-contest="ALBM">ALBM</button>
     </div>
 
     <div class="controls">
@@ -189,12 +190,16 @@
         ESCA: [
           "https://raw.githubusercontent.com/naLTheDuck/esc-json/refs/heads/main/esca.json",
         ],
+        ALBM: [
+          "https://raw.githubusercontent.com/naLTheDuck/esc-json/refs/heads/main/albm.json",
+        ],
       };
 
       const contestData = {
         ESC: {},
         JESC: {},
         ESCA: {},
+        ALBM: {},
       };
 
       let activeContest = "ESC";
@@ -306,15 +311,25 @@
           if (!countries) return;
 
           Object.entries(countries).forEach(([code, entry]) => {
-            const hasLink = Boolean(
-              entry.Performance && entry.Performance.trim() !== "",
-            );
+            const perfList = Array.isArray(entry.Performance)
+              ? entry.Performance.filter((u) => u && String(u).trim() !== "")
+              : entry.Performance && String(entry.Performance).trim() !== ""
+                ? [entry.Performance]
+                : [];
+            const hasLink = perfList.length > 0;
 
             if (onlyMissing && hasLink) return;
 
+            const artistText = Array.isArray(entry.Artist)
+              ? entry.Artist.join(" / ")
+              : entry.Artist || "-";
+            const songText = Array.isArray(entry.Song)
+              ? entry.Song.join(" / ")
+              : entry.Song || "-";
+
             if (queryTokens.length > 0) {
               const searchableText = normalizeText(
-                `${year} ${code} ${entry.Country} ${entry.Artist} ${entry.Song}`,
+                `${year} ${code} ${entry.Country} ${artistText} ${songText}`,
               );
               // Match only if EVERY typed word is found anywhere in the row
               const matchesAllTokens = queryTokens.every((token) =>
@@ -325,7 +340,12 @@
 
             visibleCount++;
             const performanceCell = hasLink
-              ? `<a href="${entry.Performance}" target="_blank" rel="noopener">Watch</a>`
+              ? perfList
+                  .map(
+                    (url, i) =>
+                      `<a href="${url}" target="_blank" rel="noopener">${perfList.length > 1 ? `Watch ${i + 1}` : "Watch"}</a>`,
+                  )
+                  .join(" • ")
               : "-";
 
             const row = document.createElement("tr");
@@ -333,8 +353,8 @@
         <td>${year}</td>
         <td>${code}</td>
         <td>${entry.Country || "-"}</td>
-        <td>${entry.Artist || "-"}</td>
-        <td>${entry.Song || "-"}</td>
+        <td>${artistText}</td>
+        <td>${songText}</td>
         <td>${entry.GF || "-"}</td>
         <td>${entry.SF1 || "-"}</td>
         <td>${entry.SF2 || "-"}</td>

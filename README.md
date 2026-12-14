@@ -7,6 +7,7 @@ Kho lưu trữ dữ liệu JSON cho **Eurovision Song Contest (ESC)**, **Junior 
 - **Eurovision (`esc`)**: 1956 – 2026 (71 kỳ, 1.831 bài dự thi)
 - **Eurovision Nhí (`jesc`)**: 2003 – 2026 (24 kỳ, 380 bài dự thi)
 - **Eurovision Châu Á (`esca`)**: 2026 (1 kỳ, 11 bài dự thi)
+- **A Little Bit More (`albm`)**: 2023 – 2026 (các tiết mục bên lề / acoustic / cover; `Song`, `Artist`, `Performance` có thể là mảng nếu một quốc gia có nhiều tiết mục trong cùng năm)
 
 ## Cấu trúc thư mục
 
@@ -21,6 +22,7 @@ esc-json/
 ├── esc-2020s.json      # Dữ liệu ESC thập niên 2020
 ├── jesc.json           # Dữ liệu Junior Eurovision
 ├── esca.json           # Dữ liệu Eurovision Asia
+├── albm.json           # Dữ liệu Eurovision: A Little Bit More
 ├── meta.json           # Thông tin nước đăng cai (hosts) và trạng thái đặc biệt (status)
 ├── index.js            # Module Node.js tổng hợp toàn bộ dữ liệu
 └── index.html          # Giao diện web tĩnh tra cứu dữ liệu
@@ -70,4 +72,5 @@ const data = require("./esc-json");
 // data.esc    -> dữ liệu ESC gộp từ tất cả các thập niên
 // data.jesc   -> dữ liệu Junior Eurovision
 // data.esca   -> dữ liệu Eurovision Asia
+// data.albm   -> dữ liệu A Little Bit More
 ```

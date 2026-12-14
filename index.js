@@ -12,6 +12,7 @@ const esc = {
 
 const jesc = require('./jesc.json');
 const esca = require('./esca.json');
+const albm = require('./albm.json');
 
 module.exports = {
   hosts: meta.hosts,
@@ -19,4 +20,5 @@ module.exports = {
   esc,
   jesc,
   esca,
+  albm,
 };
