@@ -161,6 +161,7 @@
           <th>Artist</th>
           <th>Song</th>
           <th>GF</th>
+          <th>SF</th>
           <th>SF1</th>
           <th>SF2</th>
           <th>Performance</th>
@@ -168,7 +169,7 @@
       </thead>
       <tbody id="tableBody">
         <tr>
-          <td colspan="9">Loading data...</td>
+          <td colspan="10">Loading data...</td>
         </tr>
       </tbody>
     </table>
@@ -242,7 +243,7 @@
           renderTable();
         } catch (error) {
           document.getElementById("tableBody").innerHTML =
-            `<tr><td colspan="9" style="color: red;">Error: ${error.message}</td></tr>`;
+            `<tr><td colspan="10" style="color: red;">Error: ${error.message}</td></tr>`;
         }
       }
 
@@ -356,6 +357,7 @@
         <td>${artistText}</td>
         <td>${songText}</td>
         <td>${entry.GF || "-"}</td>
+        <td>${entry.SF || "-"}</td>
         <td>${entry.SF1 || "-"}</td>
         <td>${entry.SF2 || "-"}</td>
         <td>${performanceCell}</td>
@@ -365,7 +367,7 @@
         });
 
         if (visibleCount === 0) {
-          tbody.innerHTML = `<tr><td colspan="9" style="text-align: center; color: #6b7280;">No entries match the current filters.</td></tr>`;
+          tbody.innerHTML = `<tr><td colspan="10" style="text-align: center; color: #6b7280;">No entries match the current filters.</td></tr>`;
         }
 
         countDisplay.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "entry" : "entries"}`;
