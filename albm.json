@@ -5,8 +5,8 @@
       "Artist": "Albina & Familja Kelmendi",
       "Song": ["My Number One", "Duje"],
       "Performance": [
-        "https://www.youtube.com/watch?v=lxVH65EPG4E",
-        "https://www.youtube.com/watch?v=4JLj6A-BWos"
+        "https://youtu.be/lxVH65EPG4E",
+        "https://youtu.be/4JLj6A-BWos"
       ]
     },
     "AM": {
@@ -14,8 +14,8 @@
       "Artist": "Brunette",
       "Song": ["Amar Pelos Dois", "Future Lover"],
       "Performance": [
-        "https://www.youtube.com/watch?v=Eyif39SDUwM",
-        "https://www.youtube.com/watch?v=W0TvGO4q7Fc"
+        "https://youtu.be/Eyif39SDUwM",
+        "https://youtu.be/W0TvGO4q7Fc"
       ]
     },
     "AT": {
@@ -23,8 +23,8 @@
       "Artist": "Teya & Salena",
       "Song": ["Who The Hell is Edgar? (Acoustic)", "Eurovision Medley"],
       "Performance": [
-        "https://www.youtube.com/watch?v=FwMlYmubQM8",
-        "https://www.youtube.com/watch?v=oE8QTRcnXnI"
+        "https://youtu.be/FwMlYmubQM8",
+        "https://youtu.be/oE8QTRcnXnI"
       ]
     },
     "AU": {
@@ -32,8 +32,8 @@
       "Artist": "Voyager",
       "Song": ["Break A Broken Heart", "Promise (House Mix)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=SgjSdB84FoE",
-        "https://www.youtube.com/watch?v=IqGM_8Nn3D0"
+        "https://youtu.be/SgjSdB84FoE",
+        "https://youtu.be/IqGM_8Nn3D0"
       ]
     },
     "AZ": {
@@ -41,8 +41,8 @@
       "Artist": "TuralTuranX",
       "Song": ["Gəl Ey Səhər", "Tell Me More (Acoustic)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=7sPd5yTg1BQ",
-        "https://www.youtube.com/watch?v=_ZVTKbVsuAI"
+        "https://youtu.be/7sPd5yTg1BQ",
+        "https://youtu.be/_ZVTKbVsuAI"
       ]
     },
     "BE": {
@@ -50,17 +50,17 @@
       "Artist": "Gustaph",
       "Song": ["Because of You (Acoustic)", "Where Are You?"],
       "Performance": [
-        "https://www.youtube.com/watch?v=YjPmFF6yLdo",
-        "https://www.youtube.com/watch?v=UAzWr9VqOQo"
+        "https://youtu.be/YjPmFF6yLdo",
+        "https://youtu.be/UAzWr9VqOQo"
       ]
     },
     "CH": {
       "Country": "Switzerland",
-      "Artist": "Remo Forrer feat. Luca Hänni",
+      "Artist": ["Remo Forrer feat. Luca Hänni", "Remo Forrer"],
       "Song": ["She Got Me", "Watergun (Acoustic)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=0cQXfXFYICw",
-        "https://www.youtube.com/watch?v=8DQF09cco-U"
+        "https://youtu.be/0cQXfXFYICw",
+        "https://youtu.be/8DQF09cco-U"
       ]
     },
     "CY": {
@@ -72,40 +72,40 @@
         "Break A Broken Heart (acoustic alternate version)"
       ],
       "Performance": [
-        "https://www.youtube.com/watch?v=c4dufv0sCSM",
-        "https://www.youtube.com/watch?v=72RFijCZoWY",
-        "https://www.youtube.com/watch?v=jXJxRywqM-E"
+        "https://youtu.be/c4dufv0sCSM",
+        "https://youtu.be/72RFijCZoWY",
+        "https://youtu.be/jXJxRywqM-E"
       ]
     },
     "CZ": {
       "Country": "Czechia",
       "Artist": "Vesna",
       "Song": "My Sister's Crown (Alternate version)",
-      "Performance": "https://www.youtube.com/watch?v=jyW6eOr8D-0"
+      "Performance": "https://youtu.be/jyW6eOr8D-0"
     },
     "DE": {
       "Country": "Germany",
       "Artist": "Lord Of The Lost",
       "Song": ["One Last Song", "Satellite", "Blood & Glitter (Acoustic)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=JefXBxvPElE",
-        "https://www.youtube.com/watch?v=VCYNKEcHPbg",
-        "https://www.youtube.com/watch?v=jZeEpkan4zQ"
+        "https://youtu.be/JefXBxvPElE",
+        "https://youtu.be/VCYNKEcHPbg",
+        "https://youtu.be/jZeEpkan4zQ"
       ]
     },
     "DK": {
       "Country": "Denmark",
       "Artist": "Reiley",
       "Song": "Breaking My Heart (Acoustic)",
-      "Performance": "https://www.youtube.com/watch?v=kgF8DurSW2M"
+      "Performance": "https://youtu.be/kgF8DurSW2M"
     },
     "EE": {
       "Country": "Estonia",
       "Artist": "Alika",
       "Song": ["Arcade", "Bridges (Acoustic)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=gokmUm_hojk",
-        "https://www.youtube.com/watch?v=lCvjGokGNFg"
+        "https://youtu.be/gokmUm_hojk",
+        "https://youtu.be/lCvjGokGNFg"
       ]
     },
     "ES": {
@@ -113,23 +113,23 @@
       "Artist": "Blanca Paloma",
       "Song": ["Eaea (Live)", "Secreto de Agua (Benidorm Fest 2022)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=j4TOA5jd-XY",
-        "https://www.youtube.com/watch?v=4tT63boFwCk"
+        "https://youtu.be/j4TOA5jd-XY",
+        "https://youtu.be/4tT63boFwCk"
       ]
     },
     "FI": {
       "Country": "Finland",
       "Artist": "Käärijä",
       "Song": "Cha Cha Cha (Reggae Mix)",
-      "Performance": "https://www.youtube.com/watch?v=E7kcydKIfO8"
+      "Performance": "https://youtu.be/E7kcydKIfO8"
     },
     "FR": {
       "Country": "France",
       "Artist": "La Zarra",
       "Song": ["Évidemment (Acoustic)", "L'Oiseau et l'Enfant"],
       "Performance": [
-        "https://www.youtube.com/watch?v=8Nh8R-N8Igs",
-        "https://www.youtube.com/watch?v=OtwqGiokM3E"
+        "https://youtu.be/8Nh8R-N8Igs",
+        "https://youtu.be/OtwqGiokM3E"
       ]
     },
     "GB": {
@@ -137,45 +137,48 @@
       "Artist": "Mae Muller",
       "Song": ["I Wrote A Song (The Glory)", "SOS"],
       "Performance": [
-        "https://www.youtube.com/watch?v=U4QMaYEWw8Y",
-        "https://www.youtube.com/watch?v=5AuJRlAF9dk"
+        "https://youtu.be/U4QMaYEWw8Y",
+        "https://youtu.be/5AuJRlAF9dk"
       ]
     },
     "GE": {
       "Country": "Georgia",
       "Artist": "Iru",
       "Song": "Echo (Acoustic)",
-      "Performance": "https://www.youtube.com/watch?v=Ub_bwvOnxYU"
+      "Performance": "https://youtu.be/Ub_bwvOnxYU"
     },
     "GR": {
       "Country": "Greece",
       "Artist": "Victor Vernicos",
       "Song": ["What They Say (Acoustic)", "The Winner Takes It All"],
       "Performance": [
-        "https://www.youtube.com/watch?v=sLdOzS0bJDc",
-        "https://www.youtube.com/watch?v=1fqCg9AfV7I"
+        "https://youtu.be/sLdOzS0bJDc",
+        "https://youtu.be/1fqCg9AfV7I"
       ]
     },
     "HR": {
       "Country": "Croatia",
       "Artist": "Let 3",
-      "Song": "Mama ŠČ! (Live)",
-      "Performance": "https://www.youtube.com/watch?v=saXlIVodOLM"
+      "Song": ["Mama ŠČ! (Live)", "Ero S Onoga Svijeta"],
+      "Performance": [
+        "https://youtu.be/saXlIVodOLM",
+        "https://youtu.be/pwak4R0KV_M"
+      ]
     },
     "IE": {
       "Country": "Ireland",
       "Artist": "Wild Youth",
       "Song": "We Are One (Acoustic)",
-      "Performance": "https://www.youtube.com/watch?v=H5l3BroPYmA"
+      "Performance": "https://youtu.be/H5l3BroPYmA"
     },
     "IS": {
       "Country": "Iceland",
-      "Artist": "Diljá feat. Choir of Lindakirkja",
+      "Artist": ["Diljá feat. Choir of Lindakirkja", "Diljá", "Diljá"],
       "Song": ["Hallelujah", "Hold Me Closer", "Power (Acoustic)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=5sYds_B9aoQ",
-        "https://www.youtube.com/watch?v=HEi0X-lDreA",
-        "https://www.youtube.com/watch?v=xG5NOksBynY"
+        "https://youtu.be/5sYds_B9aoQ",
+        "https://youtu.be/HEi0X-lDreA",
+        "https://youtu.be/xG5NOksBynY"
       ]
     },
     "IT": {
@@ -183,8 +186,8 @@
       "Artist": "Marco Mengoni",
       "Song": ["Mi Fiderò", "Luce"],
       "Performance": [
-        "https://www.youtube.com/watch?v=cWsDzLIQp3s",
-        "https://www.youtube.com/watch?v=NcAKwbFN51I"
+        "https://youtu.be/cWsDzLIQp3s",
+        "https://youtu.be/NcAKwbFN51I"
       ]
     },
     "LT": {
@@ -192,8 +195,8 @@
       "Artist": "Monika Linkytė",
       "Song": ["1944", "Stay"],
       "Performance": [
-        "https://www.youtube.com/watch?v=_2XftBvfzao",
-        "https://www.youtube.com/watch?v=jS1eAwm1Sfs"
+        "https://youtu.be/_2XftBvfzao",
+        "https://youtu.be/jS1eAwm1Sfs"
       ]
     },
     "LV": {
@@ -201,17 +204,17 @@
       "Artist": "Sudden Lights",
       "Song": ["Aijā (Acoustic)", "Backwards In Time"],
       "Performance": [
-        "https://www.youtube.com/watch?v=eC0wi6paCLQ",
-        "https://www.youtube.com/watch?v=Y6NAgAn3ZFc"
+        "https://youtu.be/eC0wi6paCLQ",
+        "https://youtu.be/Y6NAgAn3ZFc"
       ]
     },
     "MD": {
       "Country": "Moldova",
-      "Artist": "Pasha Parfeni feat. Capela Corală Moldova",
+      "Artist": ["Pasha Parfeni feat. Capela Corală Moldova", "Pasha Parfeni"],
       "Song": ["Soarele și Luna", "Soarele şi Luna (Fireside version)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=HHzt39dJnd8",
-        "https://www.youtube.com/watch?v=rzU3jlJ0N14"
+        "https://youtu.be/HHzt39dJnd8",
+        "https://youtu.be/rzU3jlJ0N14"
       ]
     },
     "MT": {
@@ -219,8 +222,8 @@
       "Artist": "The Busker",
       "Song": ["Dance (Our Own Party) (Orchestral version)", "Loose"],
       "Performance": [
-        "https://www.youtube.com/watch?v=BsLE9H7taWM",
-        "https://www.youtube.com/watch?v=TXbJdFHbHnM"
+        "https://youtu.be/BsLE9H7taWM",
+        "https://youtu.be/TXbJdFHbHnM"
       ]
     },
     "NL": {
@@ -228,23 +231,23 @@
       "Artist": "Mia Nicolai & Dion Cooper",
       "Song": ["The Loneliest", "Burning Daylight (Remix)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=QsFOSPoa7AE",
-        "https://www.youtube.com/watch?v=6OuJo85hxKI"
+        "https://youtu.be/QsFOSPoa7AE",
+        "https://youtu.be/6OuJo85hxKI"
       ]
     },
     "NO": {
       "Country": "Norway",
       "Artist": "Alessandra",
       "Song": "Queen of Kings (Acoustic)",
-      "Performance": "https://www.youtube.com/watch?v=dzr9n3p8GYk"
+      "Performance": "https://youtu.be/dzr9n3p8GYk"
     },
     "PL": {
       "Country": "Poland",
       "Artist": "Blanka",
       "Song": ["Solo (Acoustic)", "Satellite"],
       "Performance": [
-        "https://www.youtube.com/watch?v=Fitsis8zCzs",
-        "https://www.youtube.com/watch?v=--Oh3sKxDqc"
+        "https://youtu.be/Fitsis8zCzs",
+        "https://youtu.be/--Oh3sKxDqc"
       ]
     },
     "PT": {
@@ -252,8 +255,8 @@
       "Artist": "Mimicat",
       "Song": ["Ai Coração (Acoustic)", "Nobody Knows"],
       "Performance": [
-        "https://www.youtube.com/watch?v=uP5LH_k-7DE",
-        "https://www.youtube.com/watch?v=V9-srHRg5WI"
+        "https://youtu.be/uP5LH_k-7DE",
+        "https://youtu.be/V9-srHRg5WI"
       ]
     },
     "RO": {
@@ -261,23 +264,23 @@
       "Artist": "Theodor Andrei",
       "Song": ["Eurovision Medley", "D.G.T. (Off and On) (Theodor's Jam)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=ySJgBNexjnU",
-        "https://www.youtube.com/watch?v=o0OCOrdg-vg"
+        "https://youtu.be/ySJgBNexjnU",
+        "https://youtu.be/o0OCOrdg-vg"
       ]
     },
     "RS": {
       "Country": "Serbia",
       "Artist": "Luke Black",
       "Song": "Samo Mi Se Spava (Acoustic)",
-      "Performance": "https://www.youtube.com/watch?v=R3OzCm3WAIU"
+      "Performance": "https://youtu.be/R3OzCm3WAIU"
     },
     "SE": {
       "Country": "Sweden",
       "Artist": "Loreen",
       "Song": ["Euphoria (Acoustic)", "Tattoo (Acoustic)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=SkDrYYMGCNY",
-        "https://www.youtube.com/watch?v=zwgY1D4yme4"
+        "https://youtu.be/SkDrYYMGCNY",
+        "https://youtu.be/zwgY1D4yme4"
       ]
     },
     "SI": {
@@ -285,8 +288,8 @@
       "Artist": "Joker Out",
       "Song": ["Flowers", "Carpe Diem (Party Version)"],
       "Performance": [
-        "https://www.youtube.com/watch?v=UO52Un5t4GU",
-        "https://www.youtube.com/watch?v=-0x2tBEefZM"
+        "https://youtu.be/UO52Un5t4GU",
+        "https://youtu.be/-0x2tBEefZM"
       ]
     },
     "SM": {
@@ -297,15 +300,958 @@
         "Sunflower (Unplugged At Grandma's)"
       ],
       "Performance": [
-        "https://www.youtube.com/watch?v=XEPd0-Y-n3A",
-        "https://www.youtube.com/watch?v=ADOoCvS3Vwk"
+        "https://youtu.be/XEPd0-Y-n3A",
+        "https://youtu.be/ADOoCvS3Vwk"
       ]
     },
     "UA": {
       "Country": "Ukraine",
       "Artist": "TVORCHI",
       "Song": "Heart Of Steel (Remix)",
-      "Performance": "https://www.youtube.com/watch?v=EhG-sf8lOPY"
+      "Performance": "https://youtu.be/EhG-sf8lOPY"
+    }
+  },
+  "2024": {
+    "AL": {
+      "Country": "Albania",
+      "Artist": "BESA",
+      "Song": [
+        "TITAN (Live at the Pyramid of Tirana)",
+        "Rrjedh Në Këngë E Ligjërime (Vaçe Zela cover)",
+        "Amelia (Live at the Pyramid of Tirana)"
+      ],
+      "Performance": [
+        "https://youtu.be/6RE4lN3MBDI",
+        "https://youtu.be/KfZd9z75tzc",
+        "https://youtu.be/IUxFVXN0QoU"
+      ]
+    },
+    "AT": {
+      "Country": "Austria",
+      "Artist": "Kaleen",
+      "Song": "We Will Rave (Acoustic version)",
+      "Performance": "https://youtu.be/HA4XfnGxye4"
+    },
+    "AU": {
+      "Country": "Australia",
+      "Artist": "Electric Fields",
+      "Song": "One Milkali (One Blood) (Acoustic Version)",
+      "Performance": "https://youtu.be/8MaGfZL-Wuc"
+    },
+    "AZ": {
+      "Country": "Azerbaijan",
+      "Artist": "FAHREE feat. Ilkin Dovlatov",
+      "Song": ["Bəri Bax (Folk Song Cover)", "Özünlə Apar (OKtava Version)"],
+      "Performance": [
+        "https://youtu.be/CuAPtGvWGw0",
+        "https://youtu.be/eziSZIKWbMk"
+      ]
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Mustii",
+      "Song": "Before The Party's Over (Live and Acoustic)",
+      "Performance": "https://youtu.be/Ib5aJHSLEiE"
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Nemo",
+      "Song": "The Code (Acoustic Version)",
+      "Performance": "https://youtu.be/uKyasRqTpAw"
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Silia Kapsis",
+      "Song": ["Liar (Piano Version)", "Feeling Good (Nina Simone Cover)"],
+      "Performance": [
+        "https://youtu.be/smyZimdmtpw",
+        "https://youtu.be/UxSjyQa7I3k"
+      ]
+    },
+    "CZ": {
+      "Country": "Czechia",
+      "Artist": "Aiko",
+      "Song": [
+        "God is a Woman (Ariana Grande Cover)",
+        "Pedestal (Romantic Version)"
+      ],
+      "Performance": [
+        "https://youtu.be/tj2CejlkiwU",
+        "https://youtu.be/SerAOHWumq4"
+      ]
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "ISAAK",
+      "Song": [
+        "Can't Wait Until Tonight (Max Mutzke Cover)",
+        "Always on The Run (Live Orchestra Version)"
+      ],
+      "Performance": [
+        "https://youtu.be/x5V-SDjOwmc",
+        "https://youtu.be/ha9uok5bPlE"
+      ]
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "SABA",
+      "Song": "SAND (Acoustic)",
+      "Performance": "https://youtu.be/hq8vBKzwvG4"
+    },
+    "EE": {
+      "Country": "Estonia",
+      "Artist": "5MIINUST x Puuluup",
+      "Song": [
+        "Fairytale (Alexander Rybak Cover)",
+        "(nendest) narkootikumidest ei tea me (küll) midagi (Acoustic version)"
+      ],
+      "Performance": [
+        "https://youtu.be/2tbxsp-Sa6s",
+        "https://youtu.be/bs_Y3z7Dw90"
+      ]
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Nebulossa",
+      "Song": [
+        "ZORRA (A Little Bit More version)",
+        "Don't You Want Me (The Human League Spanish cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/huz6hb1ozDM",
+        "https://youtu.be/xY9vnx1700I"
+      ]
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Windows95man",
+      "Song": [
+        "No Rules! Spa Mix",
+        "No Rules! feat. Tapiola Sinfonietta",
+        "Freestyler (Bomfunk MC's Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/E5vUpSzxeFw",
+        "https://youtu.be/_fdQIqY8ZV4",
+        "https://youtu.be/skdkF-qYLtQ"
+      ]
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Slimane",
+      "Song": ["Voilà (Barbara Pravi cover)", "Mon amour (Meya Rework)"],
+      "Performance": [
+        "https://youtu.be/M0LQQ3mLrYk",
+        "https://youtu.be/DQx3z-glHGA"
+      ]
+    },
+    "GE": {
+      "Country": "Georgia",
+      "Artist": "Nutsa Buzaladze",
+      "Song": "Firefighter (Acoustic version)",
+      "Performance": "https://youtu.be/F6oQnyIEeKY"
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Marina Satti",
+      "Song": [
+        "ZARI (Unplugged)",
+        "Stis Naousas to Kastro (Cover/rework: Eleonora Zacharia)"
+      ],
+      "Performance": [
+        "https://youtu.be/r_G7vrg-0uY",
+        "https://youtu.be/ym1dcZIFUeY"
+      ]
+    },
+    "HR": {
+      "Country": "Croatia",
+      "Artist": "Baby Lasagna",
+      "Song": [
+        "Rim Tim Tagi Dim (Studio Session)",
+        "Don't hate yourself but... (Studio Session)"
+      ],
+      "Performance": [
+        "https://youtu.be/r6bha_zRUuE",
+        "https://youtu.be/liH0LeaiRzM"
+      ]
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "Bambie Thug",
+      "Song": ["Zombie (The Cranberries cover)", "Doomsday Blue (Intimate)"],
+      "Performance": [
+        "https://youtu.be/8LxmX6uQBbE",
+        "https://youtu.be/cFh6ghGtUdk"
+      ]
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "Hera Björk",
+      "Song": [
+        "Scared of Heights (A capella at Reykjavík Art Museum)",
+        "Je Ne Sais Quoi (Candlelight)"
+      ],
+      "Performance": [
+        "https://youtu.be/rVppZEb31B4",
+        "https://youtu.be/eYP--eTfN3k"
+      ]
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Angelina Mango",
+      "Song": ["Fila Indiana (Live)", "La noia (Acoustic)"],
+      "Performance": [
+        "https://youtu.be/RCDLYM6VNCQ",
+        "https://youtu.be/xpH2Yq4eBfA"
+      ]
+    },
+    "LT": {
+      "Country": "Lithuania",
+      "Artist": "Silvester Belt",
+      "Song": ["Luktelk (Orchestral Version)", "Rush (Troye Sivan cover)"],
+      "Performance": [
+        "https://youtu.be/Uzd5axVvf1g",
+        "https://youtu.be/l5Vk6cwXDJQ"
+      ]
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "TALI",
+      "Song": ["Fighter (Acoustic)", "Blackbird (The Beatles cover)"],
+      "Performance": [
+        "https://youtu.be/eO3dxa0a29U",
+        "https://youtu.be/AHdAxucqAJs"
+      ]
+    },
+    "LV": {
+      "Country": "Latvia",
+      "Artist": "Dons",
+      "Song": [
+        "Hollow (Live From The Basement)",
+        "Over The Rainbow (Acoustic version)"
+      ],
+      "Performance": [
+        "https://youtu.be/dLSCSQwxvfg",
+        "https://youtu.be/lwOeqlVmeuE"
+      ]
+    },
+    "MD": {
+      "Country": "Moldova",
+      "Artist": "Natalia Barbu",
+      "Song": [
+        "How Will I Know? (Whitney Houston Cover)",
+        "In The Middle (Acoustic)"
+      ],
+      "Performance": [
+        "https://youtu.be/kQKSgBRaNLU",
+        "https://youtu.be/yLAMyXmgTlM"
+      ]
+    },
+    "MT": {
+      "Country": "Malta",
+      "Artist": "Sarah Bonnici",
+      "Song": [
+        "Hold Me Closer (Cornelia Jakobs Cover)",
+        "Loop (Live In London)"
+      ],
+      "Performance": [
+        "https://youtu.be/_QK-6zKvrmY",
+        "https://youtu.be/fJ4eI9-4dvk"
+      ]
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Gåte",
+      "Song": "Ulveham (Studio Version)",
+      "Performance": "https://youtu.be/gQ4bSvH-9_I"
+    },
+    "PL": {
+      "Country": "Poland",
+      "Artist": "LUNA",
+      "Song": ["Mon Amour (Slimane cover)", "The Tower (Acoustic)"],
+      "Performance": [
+        "https://youtu.be/re4R-z-HRFc",
+        "https://youtu.be/IBD32BF3qUQ"
+      ]
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "iolanda",
+      "Song": [
+        "Grito (Acoustic at Panteão Nacional)",
+        "Lugar Certo (Acoustic at Panteão Nacional)"
+      ],
+      "Performance": [
+        "https://youtu.be/A1iiLI1XM4Q",
+        "https://youtu.be/vnE7c364SDY"
+      ]
+    },
+    "RS": {
+      "Country": "Serbia",
+      "Artist": "TEYA DORA",
+      "Song": ["Ramonda (Acoustic)", "Džanum (Piano Version)"],
+      "Performance": [
+        "https://youtu.be/te-q6dx2au8",
+        "https://youtu.be/6y1bZySkeOI"
+      ]
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "Marcus & Martinus",
+      "Song": ["Air (Acoustic)", "Unforgettable (Acoustic)"],
+      "Performance": [
+        "https://youtu.be/TMTRQohm74A",
+        "https://youtu.be/CrMUqVeuqK4"
+      ]
+    },
+    "SI": {
+      "Country": "Slovenia",
+      "Artist": "Raiven",
+      "Song": ["Veronika (Acoustic)", "Ofelija"],
+      "Performance": [
+        "https://youtu.be/QC4IExlNbz0",
+        "https://youtu.be/7G1CBfnTwyA"
+      ]
+    },
+    "SM": {
+      "Country": "San Marino",
+      "Artist": "MEGARA",
+      "Song": ["Dancing Queen (ABBA cover)", "11:11 (Brais remix)"],
+      "Performance": [
+        "https://youtu.be/OmH8jAwZqDw",
+        "https://youtu.be/3QfbYBttRow"
+      ]
+    },
+    "UA": {
+      "Country": "Ukraine",
+      "Artist": "alyona alyona & Jerry Heil",
+      "Song": "Teresa & Maria (Live Choir Version)",
+      "Performance": "https://youtu.be/9vrpXfTMseU"
+    }
+  },
+  "2025": {
+    "AL": {
+      "Country": "Albania",
+      "Artist": "Shkodra Elektronike",
+      "Song": ["Zjerm (Live & Unplugged)", "Turtulleshë"],
+      "Performance": [
+        "https://youtu.be/Qzf4AzTKLlo",
+        "https://youtu.be/GHVz0GkB0HQ"
+      ]
+    },
+    "AM": {
+      "Country": "Armenia",
+      "Artist": "PARG",
+      "Song": "SURVIVOR (Orchestral Version)",
+      "Performance": "https://youtu.be/tGOjRwlGHrI"
+    },
+    "AT": {
+      "Country": "Austria",
+      "Artist": "JJ & Conchita Wurst",
+      "Song": "Rise Like A Phoenix x Wasted Love (Mashup)",
+      "Performance": "https://youtu.be/FaTvgfopHkU"
+    },
+    "AU": {
+      "Country": "Australia",
+      "Artist": "Go-Jo",
+      "Song": [
+        "Milkshake Man (Jungle Caramel Edition)",
+        "Ooh Aah... Just A Little Bit (Gina G Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/wdYXuTLm100",
+        "https://youtu.be/sa7IM0e_2hE"
+      ]
+    },
+    "AZ": {
+      "Country": "Azerbaijan",
+      "Artist": "Mamagama",
+      "Song": [
+        "Run With U (Deep House Version)",
+        "Somebody To Love (Jefferson Airplane Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/hNU6AUS6mBw",
+        "https://youtu.be/_lB3Jg4PRhw"
+      ]
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "Red Sebastian",
+      "Song": "Arcade (Duncan Laurence Cover)",
+      "Performance": "https://youtu.be/YpYDHHNYnMY"
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Zoë Më",
+      "Song": ["Swiss Mëdley", "Voyage (Live Session)"],
+      "Performance": [
+        "https://youtu.be/MEvsZ62LMLw",
+        "https://youtu.be/WiGu3dIt64k"
+      ]
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": ["Theo Evan", "Demy X Theo Evan"],
+      "Song": ["Shh (Acoustic Version)", "Diafanis"],
+      "Performance": [
+        "https://youtu.be/h25axmGwcso",
+        "https://youtu.be/MAtAsaDuJTw"
+      ]
+    },
+    "CZ": {
+      "Country": "Czechia",
+      "Artist": "ADONXS",
+      "Song": [
+        "Doomsday Blue (Bambie Thug Cover)| Czechia 🇨🇿",
+        "Kiss Kiss Goodbye (Acoustic Version)",
+        "My My My! (Troye Sivan Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/dpnBCStR3kw",
+        "https://youtu.be/18IUIkr_FzU",
+        "https://youtu.be/_Etekz8FNLQ"
+      ]
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Abor & Tynna",
+      "Song": ["Baller (nowifi Remix)", "Baller (Acoustic Hungarian Version)"],
+      "Performance": [
+        "https://youtu.be/XSJ7kChv110",
+        "https://youtu.be/UN0bTJ3NUSs"
+      ]
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Sissal",
+      "Song": "Hallucination (Live at DR Koncerthuset)",
+      "Performance": "https://youtu.be/hC3ECaEsmPA"
+    },
+    "EE": {
+      "Country": "Estonia",
+      "Artist": "Tommy Cash",
+      "Song": ["Espresso Macchiato (Remix)", "4′33″ (John Cage Cover)"],
+      "Performance": [
+        "https://youtu.be/elIcSmQ5VUA",
+        "https://youtu.be/fiuPIoHUDMY"
+      ]
+    },
+    "ES": {
+      "Country": "Spain",
+      "Artist": "Melody",
+      "Song": [
+        "ESA DIVA (Symphonic Version)",
+        "Vuelve Conmigo (Anabel Conde Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/PrK9ZhoLKtQ",
+        "https://youtu.be/BIWAYnjE198"
+      ]
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Erika Vikman",
+      "Song": "ICH KOMME (ROOS+BERG Remix)",
+      "Performance": "https://youtu.be/99USx1qt6B8"
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Louane",
+      "Song": ["maman (Acoustic Version)", "Where Is My Mind (Pixies Cover)"],
+      "Performance": [
+        "https://youtu.be/oXghiga0yBg",
+        "https://youtu.be/ZVemL9TGPZA"
+      ]
+    },
+    "GB": {
+      "Country": "United Kingdom",
+      "Artist": "Remember Monday",
+      "Song": "Husavik (My Hometown)",
+      "Performance": "https://youtu.be/bRTyLRsHDvU"
+    },
+    "GE": {
+      "Country": "Georgia",
+      "Artist": "Mariam Shengelia",
+      "Song": "C'est La Vie (Claude Cover)",
+      "Performance": "https://youtu.be/xuiFl4ZPAfM"
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Klavdia",
+      "Song": [
+        "Asteromáta (Acoustic Version)",
+        "Touch Me (Rui Da Silva Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/PeQRKaMNd68",
+        "https://youtu.be/k1nmT9KuAHE"
+      ]
+    },
+    "HR": {
+      "Country": "Croatia",
+      "Artist": "Marko Bošnjak",
+      "Song": ["Poison Cake (Acoustic)", "Moli za nas (Acoustic)"],
+      "Performance": [
+        "https://youtu.be/Zg_-_2U1vdU",
+        "https://youtu.be/femiwwOHCig"
+      ]
+    },
+    "IE": {
+      "Country": "Ireland",
+      "Artist": "EMMY",
+      "Song": [
+        "Laika Party (at Trinity College)",
+        "Laika Party (Acoustic Version)",
+        "Hold Me Now (Johnny Logan Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/0aEkQYuswBk",
+        "https://youtu.be/cxJHGmTo6O0",
+        "https://youtu.be/WiTvnw32GNo"
+      ]
+    },
+    "IS": {
+      "Country": "Iceland",
+      "Artist": "VÆB",
+      "Song": [
+        "Jaja Ding Dong (Will Ferrell & My Marianne Cover)",
+        "RÓA in English (Live Jazz Version)",
+        "Welcome To The Jungle (Guns N' Roses Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/F8_nIk7KBfQ",
+        "https://youtu.be/l5fUxXTd--U",
+        "https://youtu.be/O5UzHZa1tCU"
+      ]
+    },
+    "IT": {
+      "Country": "Italy",
+      "Artist": "Lucio Corsi",
+      "Song": [
+        "Situazione complicata (Live Version)",
+        "Volevo Essere Un Duro (Live at Domenica In)"
+      ],
+      "Performance": [
+        "https://youtu.be/CyoY1fiVIjM",
+        "https://youtu.be/PwqeDw-2_kk"
+      ]
+    },
+    "LT": {
+      "Country": "Lithuania",
+      "Artist": "Katarsis",
+      "Song": ["Tavo Akys (Choir Version)", "Balta Meilė (Lemon Joy Cover)"],
+      "Performance": [
+        "https://youtu.be/TV3R0h5nSOA",
+        "https://youtu.be/Qd8f377oSlY"
+      ]
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Laura Thorn",
+      "Song": [
+        "Poupée Électrique",
+        "La Poupée Monte Le Son (Acoustic)",
+        "A Change Is Gonna Come (Sam Cooke Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/cvOCPLw4vHs",
+        "https://youtu.be/LTsJIk7sWiM",
+        "https://youtu.be/QO8BS1FW9_4"
+      ]
+    },
+    "LV": {
+      "Country": "Latvia",
+      "Artist": "Tautumeitas",
+      "Song": [
+        "Saudade, Saudade (MARO Cover)",
+        "Bur Man Laimi (Acoustic Version)"
+      ],
+      "Performance": [
+        "https://youtu.be/fvstCcYuTh8",
+        "https://youtu.be/aJz_msvn53Y"
+      ]
+    },
+    "ME": {
+      "Country": "Montenegro",
+      "Artist": "Nina Žižić",
+      "Song": [
+        "Marija Magdalena (Doris Dragović Cover)",
+        "Dobrodošli (Acoustic)"
+      ],
+      "Performance": [
+        "https://youtu.be/Bl9fwD4OsfU",
+        "https://youtu.be/CYSsKIctWK4"
+      ]
+    },
+    "MT": {
+      "Country": "Malta",
+      "Artist": "Miriana Conte",
+      "Song": [
+        "SERVING (Live at the Museum of Archaeology)",
+        "My Number One (Helena Paparizou Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/DhKMqu3quKM",
+        "https://youtu.be/L795CcGPEAY"
+      ]
+    },
+    "NL": {
+      "Country": "Netherlands",
+      "Artist": "Claude",
+      "Song": "C'est La Vie (Acoustic Version)| Netherlands 🇳🇱",
+      "Performance": "https://youtu.be/ih10U_ju9jw"
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "Kyle Alessandro",
+      "Song": "Lighter (with The Norwegian Radio Orchestra)",
+      "Performance": "https://youtu.be/w599Rio7qpc"
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "NAPA",
+      "Song": [
+        "Deslocado (Live Version with Choir and Chordophones)",
+        "Enredos"
+      ],
+      "Performance": [
+        "https://youtu.be/NuL1knSCG_c",
+        "https://youtu.be/iMpZvA427vs"
+      ]
+    },
+    "RS": {
+      "Country": "Serbia",
+      "Artist": "Princ",
+      "Song": ["Mila (French Version)", "Heroes (Måns Zelmerlöw Cover)"],
+      "Performance": [
+        "https://youtu.be/Sl03gL7BpdY",
+        "https://youtu.be/4VLps87CJI8"
+      ]
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "KAJ",
+      "Song": ["Karar i arbeit", "Bara Bada Bastu (Live & Unplugged)"],
+      "Performance": [
+        "https://youtu.be/5OGUQdC7rgw",
+        "https://youtu.be/C9eY1ANKV-g"
+      ]
+    },
+    "SI": {
+      "Country": "Slovenia",
+      "Artist": ["Klemen", "Klemen & Dave Benton"],
+      "Song": [
+        "How Much Time Do We Have Left (Edward Clug Choreography)",
+        "How Much Time Do We Have Left"
+      ],
+      "Performance": [
+        "https://youtu.be/y1enIVwed30",
+        "https://youtu.be/PDdCMsIP1PE"
+      ]
+    },
+    "SM": {
+      "Country": "San Marino",
+      "Artist": "Gabry Ponte",
+      "Song": ["Easy On My Heart", "Exotica (Eurovision Vlog)"],
+      "Performance": [
+        "https://youtu.be/qF1XcQCCJF0",
+        "https://youtu.be/oMh9n9qVQyk"
+      ]
+    },
+    "UA": {
+      "Country": "Ukraine",
+      "Artist": "Ziferblat",
+      "Song": [
+        "Bird of Pray (Acoustic Version)",
+        "Amar Pelos Dois (Salvador Sobral Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/xMSUIlV2bXg",
+        "https://youtu.be/QntjZejcP04"
+      ]
+    }
+  },
+  "2026": {
+    "AL": {
+      "Country": "Albania",
+      "Artist": "Alis",
+      "Song": ["The Code (Nemo Cover)", "Nân (Piano Version)"],
+      "Performance": [
+        "https://youtu.be/uIKQ0jFp-2A",
+        "https://youtu.be/z9_668dy1FU"
+      ]
+    },
+    "AU": {
+      "Country": "Australia",
+      "Artist": "Delta Goodrem",
+      "Song": ["Tattoo (Loreen Cover)", "Eclipse (Steve Anderson Remix)"],
+      "Performance": [
+        "https://youtu.be/ss_q07p2bz8",
+        "https://youtu.be/SVKuGnqxW-8"
+      ]
+    },
+    "AZ": {
+      "Country": "Azerbaijan",
+      "Artist": "JIVA",
+      "Song": ["We Could Be The Same (maNga Cover)", "Just Go (Rock Version)"],
+      "Performance": [
+        "https://youtu.be/asPLyajr7HU",
+        "https://youtu.be/ZStZkkCBdEI"
+      ]
+    },
+    "BE": {
+      "Country": "Belgium",
+      "Artist": "ESSYLA",
+      "Song": [
+        "Poupée De Cire, Poupée De Son (France Gall Cover)",
+        "Dancing on the Ice (Piano Version)"
+      ],
+      "Performance": [
+        "https://youtu.be/Rfo5QwjVc1Q",
+        "https://youtu.be/hYTi2htr29c"
+      ]
+    },
+    "BG": {
+      "Country": "Bulgaria",
+      "Artist": "Željko Joksimović & DARA",
+      "Song": "Lane Moje",
+      "Performance": "https://youtu.be/P-JcvMcGmlA"
+    },
+    "CH": {
+      "Country": "Switzerland",
+      "Artist": "Veronica Fusaro",
+      "Song": "Satellite (Lena Cover)",
+      "Performance": "https://youtu.be/OuIbxfYdgls"
+    },
+    "CY": {
+      "Country": "Cyprus",
+      "Artist": "Little Antigoni",
+      "Song": "My Number One (Helena Paparizou Cover)",
+      "Performance": "https://youtu.be/ci-Fz7rrOTo"
+    },
+    "CZ": {
+      "Country": "Czechia",
+      "Artist": "Daniel Zizka",
+      "Song": [
+        "Amar Pelos Dois (Salvador Sobral Cover)",
+        "CROSSROADS (Live in Studio 5)"
+      ],
+      "Performance": [
+        "https://youtu.be/R6hQmoioRjo",
+        "https://youtu.be/kSAfz4NyaqQ"
+      ]
+    },
+    "DE": {
+      "Country": "Germany",
+      "Artist": "Sarah Engels",
+      "Song": "Nel Blu Dipinto Di Blu (Domenico Modugno Cover)",
+      "Performance": "https://youtu.be/yg98nGqRqHA"
+    },
+    "DK": {
+      "Country": "Denmark",
+      "Artist": "Søren Torpegaard Lund",
+      "Song": "Forlad Mig Ikke Her (Céline Dion Cover)",
+      "Performance": "https://youtu.be/l27h5ywXC-E"
+    },
+    "FI": {
+      "Country": "Finland",
+      "Artist": "Linda Lampenius x Pete Parkkonen",
+      "Song": "Liekinheitin (Orchestral Version)",
+      "Performance": "https://youtu.be/rKnfJQWaORs"
+    },
+    "FR": {
+      "Country": "France",
+      "Artist": "Monroe",
+      "Song": ["Tattoo (Loreen Cover)", "Regarde ! (Piano Version)"],
+      "Performance": [
+        "https://youtu.be/LQZC8jupq0U",
+        "https://youtu.be/fOvxq61sJ_8"
+      ]
+    },
+    "GR": {
+      "Country": "Greece",
+      "Artist": "Akylas",
+      "Song": ["Super Ferto", "Rise Like a Phoenix (Conchita Wurst cover)"],
+      "Performance": [
+        "https://youtu.be/B4nifaEmihU",
+        "https://youtu.be/F8ei-mqCHrc"
+      ]
+    },
+    "HR": {
+      "Country": "Croatia",
+      "Artist": "LELEK",
+      "Song": ["Andromeda (Choral Version)", "Wild Dances (Ruslana Cover)"],
+      "Performance": [
+        "https://youtu.be/HbVNYpSsFgU",
+        "https://youtu.be/BAYniTqTQo4"
+      ]
+    },
+    "LT": {
+      "Country": "Lithuania",
+      "Artist": "Lion Ceccah",
+      "Song": [
+        "Sólo Quiero Más (Live Orchestral Version)",
+        "Congratulations (Cliff Richard Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/4xmkVKw19Mk",
+        "https://youtu.be/sqEIB7xrzO8"
+      ]
+    },
+    "LU": {
+      "Country": "Luxembourg",
+      "Artist": "Eva Marija",
+      "Song": [
+        "Eins, Zwei, Drei (LOOK MUM NO COMPUTER Cover)",
+        "Mother Nature (Folk Version)",
+        "Ne Partez Pas Sans Moi (Céline Dion cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/oY-nyJp6svo",
+        "https://youtu.be/aCRP5ue6cTI",
+        "https://youtu.be/WU4mOBpYH8g"
+      ]
+    },
+    "LV": {
+      "Country": "Latvia",
+      "Artist": "Atvara",
+      "Song": [
+        "Ēnā (Acoustic Version)",
+        "Fly On The Wings Of Love (Olsen Brothers Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/6f8H3JB49vk",
+        "https://youtu.be/Qj68_TPvsDQ"
+      ]
+    },
+    "MD": {
+      "Country": "Moldova",
+      "Artist": "Satoshi",
+      "Song": [
+        "Viva, Moldova! (Club Version)",
+        "Rim Tim Tagi Dim (Baby Lasagna Cover)",
+        "Viva Moldova! (Hardstyle Remix)"
+      ],
+      "Performance": [
+        "https://youtu.be/kyOjM4WRu3U",
+        "https://youtu.be/Ewc5UIfcs_0",
+        "https://youtu.be/gJuryhE8_DA"
+      ]
+    },
+    "ME": {
+      "Country": "Montenegro",
+      "Artist": "Tamara Živković",
+      "Song": [
+        "Nova Zora (Orchestral Version)",
+        "Nova Zora (English Version)",
+        "Euphoria (After Dark) - Loreen cover"
+      ],
+      "Performance": [
+        "https://youtu.be/ycc87t232kw",
+        "https://youtu.be/8EgKMgchUEM",
+        "https://youtu.be/2o46kihDYms"
+      ]
+    },
+    "MT": {
+      "Country": "Malta",
+      "Artist": "AIDAN",
+      "Song": [
+        "Bella (Fireworks Live Performance)",
+        "Per Sempre Sì (Sal Da Vinci Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/Z-AJE5UNk50",
+        "https://youtu.be/pJdYYewMuQI"
+      ]
+    },
+    "NO": {
+      "Country": "Norway",
+      "Artist": "JONAS LOVV",
+      "Song": [
+        "YA YA YA (with The Norwegian Radio Orchestra)",
+        "Arcade (Duncan Laurence Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/QUpte3gFzCA",
+        "https://youtu.be/J5jhABNYmfA"
+      ]
+    },
+    "PL": {
+      "Country": "Poland",
+      "Artist": "ALICJA & Sienna Gospel Choir",
+      "Song": "Pray (Gospel Version)",
+      "Performance": "https://youtu.be/TBFc2PB4dsc"
+    },
+    "PT": {
+      "Country": "Portugal",
+      "Artist": "Bandidos do Cante",
+      "Song": ["Saudade, Saudade (MARO Cover)", "Rosa (Choral Version)"],
+      "Performance": [
+        "https://youtu.be/cbTcgx0RdQM",
+        "https://youtu.be/uNbQczpaKC0"
+      ]
+    },
+    "RO": {
+      "Country": "Romania",
+      "Artist": "Alexandra Căpitănescu",
+      "Song": [
+        "Choke Me (Piano Version)",
+        "Choke Me (Live Version)",
+        "Fuego (Eleni Foureira Cover)"
+      ],
+      "Performance": [
+        "https://youtu.be/d7wjJvIK95g",
+        "https://youtu.be/8bVbYDje_-Q",
+        "https://youtu.be/UHwws-P41-8"
+      ]
+    },
+    "RS": {
+      "Country": "Serbia",
+      "Artist": "LAVINA",
+      "Song": [
+        "In My Dreams (Wig Wam Cover)",
+        "Kraj Mene (Symphonic Version)",
+        "Kraj Mene (English Version)"
+      ],
+      "Performance": [
+        "https://youtu.be/TnEHBuwzi5I",
+        "https://youtu.be/XWsvSjQqOlk",
+        "https://youtu.be/7MShFVJwzwE"
+      ]
+    },
+    "SE": {
+      "Country": "Sweden",
+      "Artist": "FELICIA",
+      "Song": ["My System (Acoustic Version)", "Främling (Carola Cover)"],
+      "Performance": [
+        "https://youtu.be/fIy0ixNHZYg",
+        "https://youtu.be/DzY1Tx_RpR4"
+      ]
+    },
+    "SM": {
+      "Country": "San Marino",
+      "Artist": "SENHIT",
+      "Song": [
+        "Occidentali's Karma (Francesco Gabbani Cover)",
+        "Superstar (Acoustic Version)"
+      ],
+      "Performance": [
+        "https://youtu.be/8U_LLb06g6g",
+        "https://youtu.be/MY7i16XYfOw"
+      ]
+    },
+    "UA": {
+      "Country": "Ukraine",
+      "Artist": "LELÉKA",
+      "Song": [
+        "Baller (Abor & Tynna Cover)",
+        "Ridnym (Live with Strings & Bandura)"
+      ],
+      "Performance": [
+        "https://youtu.be/c-ns_VJ_ds0",
+        "https://youtu.be/IoDw_iixI84"
+      ]
     }
   }
 }
